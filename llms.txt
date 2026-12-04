@@ -44,6 +44,7 @@ Laid off from a BPO job during the pandemic, Louie was introduced to GoHighLevel
   - Primal Breath & Coaching (Australia), event funnel, about 80% show-up: https://louieva.github.io/case-studies/primal-breath-event-funnel/
   - AI speed-to-lead system for a multi-location fitness franchise: https://louieva.github.io/case-studies/ai-speed-to-lead-franchise/
   - Limitless Potential Institute, online course funnel, member portal and automations: https://louieva.github.io/case-studies/limitless-potential-institute/
+  - Shopify orders to GoHighLevel course access, one webhook workflow (509 order events processed): https://louieva.github.io/case-studies/shopify-to-gohighlevel-course-access/
 - Blog: https://louieva.github.io/blog/
   - Missed call text back in GoHighLevel: https://louieva.github.io/blog/missed-call-text-back/
   - How to track Google Ads conversions in GoHighLevel: https://louieva.github.io/blog/google-ads-conversion-tracking-gohighlevel/
