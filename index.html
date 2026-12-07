@@ -700,6 +700,11 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
   *,*::before,*::after{animation:none !important;transition:none !important}
   html{scroll-behavior:auto}
 }
+.book{background:#fff;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.book .wrap{display:block}
+.book p.sub{margin-top:14px;font-size:18px;max-width:620px}
+.book .cal{margin-top:32px;min-height:640px;border:1px solid var(--rule);border-radius:14px;overflow:hidden;background:#fff}
+@media (max-width:640px){.book .cal{min-height:720px}}
 </style>
 </head>
 <body data-cur="eur">
@@ -717,6 +722,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
     <a href="/videos/">Videos</a>
     <a href="/blog/">Blog</a>
     <a href="/resources/">Free VA templates</a>
+    <a href="#book">Book a call</a>
     <a class="call" href="https://wa.me/639161904865?text=Hi%20Louie%2C%20I%20saw%20your%20website%20and%20want%20to%20chat%20about%20my%20business." rel="noopener" target="_blank">WhatsApp me</a>
   </nav>
 </header>
@@ -1092,6 +1098,21 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
   </div>
 </section>
 
+<section id="book" class="book" aria-labelledby="book-title">
+  <div class="wrap">
+    <h2 id="book-title" class="sec-title">Book a free discovery call</h2>
+    <p class="sub">Pick a time that suits you. Tell me what you sell and who you sell to, and we'll work out what to build first. Rather message? <a href="https://wa.me/639161904865?text=Hi%20Louie%2C%20I%20saw%20your%20website%20and%20want%20to%20chat%20about%20my%20business." rel="noopener" target="_blank">WhatsApp me</a> instead.</p>
+    <div class="cal">
+      <!-- Koalendar Inline Embed Start -->
+      <div id="inline-widget-free-discovery-call-with-louie"></div>
+      <script>window.Koalendar=window.Koalendar||function(){(Koalendar.props=Koalendar.props||[]).push(arguments)};</script>
+      <script async src="https://koalendar.com/assets/widget.js"></script>
+      <script>Koalendar('inline', {"url":"https://koalendar.com/e/free-discovery-call-with-louie","selector":"#inline-widget-free-discovery-call-with-louie"});</script>
+      <!-- Koalendar Inline Embed End -->
+    </div>
+  </div>
+</section>
+
 <section id="contact" class="end" aria-labelledby="contact-title">
   <div class="wrap">
     <div>
@@ -1099,6 +1120,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
       <p>Tell me what you sell and who you sell to. I'll tell you which bundle fits and what I'd build first. Just send a message on WhatsApp. No forms, no pitch deck.</p>
       <div class="go">
         <a class="btn" href="https://wa.me/639161904865?text=Hi%20Louie%2C%20I%20saw%20your%20website%20and%20want%20to%20chat%20about%20my%20business." rel="noopener" target="_blank">WhatsApp me</a>
+        <a class="more" href="#book">Or book a free call &rarr;</a>
         <a class="more" href="mailto:louiedelacruz012417@gmail.com">Or email me: louiedelacruz012417@gmail.com</a>
       </div>
     </div>
