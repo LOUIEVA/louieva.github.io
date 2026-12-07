@@ -413,18 +413,40 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 @media (max-width:600px){.facts{grid-template-columns:minmax(0,1fr)}}
 </style>
 <style>.prose figure.lead-img{margin:0 0 8px}.prose figure.lead-img img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--rule)}</style>
+<style id="dd-css">
+.dd{position:relative}
+.dd summary{list-style:none;cursor:pointer;color:var(--muted);min-height:44px;display:inline-flex;align-items:center;gap:8px;font-size:15px}
+.dd summary::-webkit-details-marker{display:none}
+.dd summary::after{content:"";width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.dd[open] summary::after{transform:translateY(1px) rotate(-135deg)}
+.dd summary:hover,.dd[open] summary{color:var(--ink)}
+.dd-menu{position:absolute;left:-12px;top:100%;z-index:60;min-width:240px;background:#fff;border:1px solid var(--rule);border-radius:14px;box-shadow:0 16px 40px rgba(19,32,47,.14);padding:8px;display:grid}
+nav .dd-menu a{color:var(--ink);padding:8px 12px;border-radius:10px;min-height:44px;display:flex;align-items:center;text-decoration:none;font-weight:500}
+nav .dd-menu a:hover{background:var(--paper);color:var(--blue)}
+@media (max-width:700px){.dd[open]{flex-basis:100%}.dd-menu{position:static;box-shadow:none;margin:2px 0 8px;min-width:0}}
+</style>
+<script>document.addEventListener('click',function(e){document.querySelectorAll('details.dd[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open')})});document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('details.dd[open]').forEach(function(d){d.removeAttribute('open')})});</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="wrap top">
   <a class="name" href="/">Louie Dela Cruz</a>
   <nav aria-label="Main">
-    <a href="/#services">Services</a>
+    <a href="/services/">Services</a>
     <a href="/gohighlevel-for-tradies/">For tradies</a>
     <a href="/case-studies/">Case studies</a>
     <a href="/#pricing">Pricing</a>
     <a href="/blog/">Blog</a>
-    <a href="/gohighlevel-setup-cost/">Costs guide</a>
+    <details class="dd">
+      <summary>VA Resources</summary>
+      <div class="dd-menu">
+        <a href="/tools/">Free VA tools</a>
+        <a href="/resources/">Free VA templates</a>
+        <a href="/skills/">Free VA skills courses</a>
+        <a href="/videos/">VA videos</a>
+      </div>
+    </details>
+    <a href="/#book">Book a call</a>
     <a class="call" href="https://wa.me/639161904865?text=Hi%20Louie%2C%20I%20saw%20your%20website%20and%20want%20to%20chat%20about%20my%20business." rel="noopener" target="_blank">WhatsApp me</a>
   </nav>
 </header>
@@ -505,6 +527,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
       <a href="/services/">Services</a>
       <a href="/videos/">Videos</a>
       <a href="/resources/">Free VA templates</a>
+      <a href="/tools/">Free VA tools</a>
       <a href="/skills/">Free VA skills</a>
       <a href="/sitemap/">Site map</a>
     </nav>

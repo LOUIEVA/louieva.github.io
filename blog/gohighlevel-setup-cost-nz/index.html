@@ -463,6 +463,19 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 </style>
 <style>.prose figure.lead-img{margin:0 0 8px}.prose figure.lead-img img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--rule)}</style>
 <style>.prose figure{margin:32px 0 0}.prose figure img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--rule)}.prose figcaption{margin-top:10px;font-size:15px;color:var(--muted)}.prose figure.lead-img{margin-top:0}.vid-embed{position:relative;margin-top:20px;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--rule);background:#000}.vid-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}</style>
+<style id="dd-css">
+.dd{position:relative}
+.dd summary{list-style:none;cursor:pointer;color:var(--muted);min-height:44px;display:inline-flex;align-items:center;gap:8px;font-size:15px}
+.dd summary::-webkit-details-marker{display:none}
+.dd summary::after{content:"";width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.dd[open] summary::after{transform:translateY(1px) rotate(-135deg)}
+.dd summary:hover,.dd[open] summary{color:var(--ink)}
+.dd-menu{position:absolute;left:-12px;top:100%;z-index:60;min-width:240px;background:#fff;border:1px solid var(--rule);border-radius:14px;box-shadow:0 16px 40px rgba(19,32,47,.14);padding:8px;display:grid}
+nav .dd-menu a{color:var(--ink);padding:8px 12px;border-radius:10px;min-height:44px;display:flex;align-items:center;text-decoration:none;font-weight:500}
+nav .dd-menu a:hover{background:var(--paper);color:var(--blue)}
+@media (max-width:700px){.dd[open]{flex-basis:100%}.dd-menu{position:static;box-shadow:none;margin:2px 0 8px;min-width:0}}
+</style>
+<script>document.addEventListener('click',function(e){document.querySelectorAll('details.dd[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open')})});document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('details.dd[open]').forEach(function(d){d.removeAttribute('open')})});</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -474,7 +487,16 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
     <a href="/case-studies/">Case studies</a>
     <a href="/#pricing">Pricing</a>
     <a href="/blog/">Blog</a>
-    <a href="/gohighlevel-setup-cost/">Costs guide</a>
+    <details class="dd">
+      <summary>VA Resources</summary>
+      <div class="dd-menu">
+        <a href="/tools/">Free VA tools</a>
+        <a href="/resources/">Free VA templates</a>
+        <a href="/skills/">Free VA skills courses</a>
+        <a href="/videos/">VA videos</a>
+      </div>
+    </details>
+    <a href="/#book">Book a call</a>
     <a class="call" href="https://wa.me/639161904865?text=Hi%20Louie%2C%20I%20saw%20your%20website%20and%20want%20to%20chat%20about%20my%20business." rel="noopener" target="_blank">WhatsApp me</a>
   </nav>
 </header>
@@ -498,6 +520,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
   <div class="wrap"><div class="prose">
 <figure class="lead-img"><img src="/images/blog/gohighlevel-setup-cost-nz.webp" alt="GoHighLevel setup cost in New Zealand (2026)" width="1200" height="630" fetchpriority="high" decoding="async"></figure>
 
+<p class="toolcta" style="margin:28px 0 0;padding:16px 20px;border:1px solid var(--rule);border-left:4px solid var(--blue);border-radius:12px;background:#fff;max-width:760px"><strong>Free tool:</strong> try the <a href="/tools/gohighlevel-cost-calculator/">GoHighLevel cost calculator</a> to see plan, setup and monthly cost in Australian dollars.</p>
 <h2>Cost 1: the HighLevel subscription</h2>
 <p>HighLevel prices its plans in US dollars. According to the <a href="https://help.gohighlevel.com/support/solutions/articles/155000001156-highlevel-pricing-guide" rel="noopener" target="_blank">HighLevel pricing guide</a>, the agency plans are $97, $297 and $497 a month. Most single businesses are fine on Starter at $97. On top of that, texts, calls, emails and AI features are billed on usage, so a quiet month costs less than a busy one.</p>
 <h2>Watch: the short version</h2><div class="vid-embed"><iframe src="https://www.youtube-nocookie.com/embed/P_g3BA823Co" title="GoHighLevel Setup Cost in New Zealand (2026 Guide)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><h2>Cost 2: the setup</h2>
@@ -556,6 +579,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
       <a href="/blog/">Blog</a>
       <a href="/videos/">Videos</a>
       <a href="/resources/">Free VA templates</a>
+      <a href="/tools/">Free VA tools</a>
       <a href="/skills/">Free VA skills</a>
       <a href="/sitemap/">Site map</a>
     </nav>

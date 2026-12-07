@@ -731,6 +731,19 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 @media (max-width:600px){.hv-art{width:100%;max-width:360px}.chip{font-size:12.5px;padding:7px 11px;gap:6px}.chip::before{width:6px;height:6px}.chip.c1{left:0;top:22%}.chip.c2{right:0;top:12%}.chip.c3{left:0;top:48%}.chip.c4{right:0;top:42%}.chip.c5{left:0;top:76%}.chip.c6{right:0;top:70%}}
 @media (prefers-reduced-motion:reduce){.chip{animation:none}}
 </style>
+<style id="dd-css">
+.dd{position:relative}
+.dd summary{list-style:none;cursor:pointer;color:var(--muted);min-height:44px;display:inline-flex;align-items:center;gap:8px;font-size:15px}
+.dd summary::-webkit-details-marker{display:none}
+.dd summary::after{content:"";width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.dd[open] summary::after{transform:translateY(1px) rotate(-135deg)}
+.dd summary:hover,.dd[open] summary{color:var(--ink)}
+.dd-menu{position:absolute;left:-12px;top:100%;z-index:60;min-width:240px;background:#fff;border:1px solid var(--rule);border-radius:14px;box-shadow:0 16px 40px rgba(19,32,47,.14);padding:8px;display:grid}
+nav .dd-menu a{color:var(--ink);padding:8px 12px;border-radius:10px;min-height:44px;display:flex;align-items:center;text-decoration:none;font-weight:500}
+nav .dd-menu a:hover{background:var(--paper);color:var(--blue)}
+@media (max-width:700px){.dd[open]{flex-basis:100%}.dd-menu{position:static;box-shadow:none;margin:2px 0 8px;min-width:0}}
+</style>
+<script>document.addEventListener('click',function(e){document.querySelectorAll('details.dd[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open')})});document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('details.dd[open]').forEach(function(d){d.removeAttribute('open')})});</script>
 </head>
 <body data-cur="eur">
 <a class="skip" href="#main">Skip to content</a>
@@ -744,9 +757,16 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
     <a href="#about">About</a>
     <a href="/gohighlevel-for-tradies/">For tradies</a>
     <a href="/case-studies/">Case studies</a>
-    <a href="/videos/">Videos</a>
     <a href="/blog/">Blog</a>
-    <a href="/resources/">Free VA templates</a>
+    <details class="dd">
+      <summary>VA Resources</summary>
+      <div class="dd-menu">
+        <a href="/tools/">Free VA tools</a>
+        <a href="/resources/">Free VA templates</a>
+        <a href="/skills/">Free VA skills courses</a>
+        <a href="/videos/">VA videos</a>
+      </div>
+    </details>
     <a href="#book">Book a call</a>
     <a class="call" href="https://wa.me/639161904865?text=Hi%20Louie%2C%20I%20saw%20your%20website%20and%20want%20to%20chat%20about%20my%20business." rel="noopener" target="_blank">WhatsApp me</a>
   </nav>
@@ -1163,6 +1183,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
       <a href="/case-studies/">GoHighLevel case studies</a>
       <a href="/blog/">GoHighLevel blog</a>
       <a href="/resources/">Free VA resume and portfolio templates</a>
+      <a href="/tools/">Free VA tools</a>
       <a href="/services/">Services</a>
       <a href="/videos/">Videos</a>
       <a href="/skills/">Free VA skills</a>

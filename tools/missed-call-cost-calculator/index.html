@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<title>Missed Call Cost Calculator for Tradies and Small Business</title>
+<meta name="description" content="See how much missed calls cost your business each month and year. Free calculator for trades and small businesses in the UK, Ireland, Australia and NZ.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Louie Dela Cruz">
+<link rel="canonical" href="https://louieva.github.io/tools/missed-call-cost-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Louie Dela Cruz">
+<meta property="og:title" content="Missed Call Cost Calculator for Tradies and Small Business">
+<meta property="og:description" content="See how much missed calls cost your business each month and year. Free calculator for trades and small businesses in the UK, Ireland, Australia and NZ.">
+<meta property="og:url" content="https://louieva.github.io/tools/missed-call-cost-calculator/">
+<meta property="og:image" content="https://louieva.github.io/images/og-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://louieva.github.io/images/og-share.jpg">
+<meta name="theme-color" content="#13202F">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://louieva.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Free tools",
+     "item": "https://louieva.github.io/tools/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Missed call cost calculator",
+     "item": "https://louieva.github.io/tools/missed-call-cost-calculator/"
+    }
+   ]
+  },
+  {
+   "@type": "WebApplication",
+   "name": "Missed Call Cost Calculator",
+   "url": "https://louieva.github.io/tools/missed-call-cost-calculator/",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "Any (runs in your browser)",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0"
+   },
+   "description": "See how much missed calls cost your business each month and year. Free calculator for trades and small businesses in the UK, Ireland, Australia and NZ.",
+   "author": {
+    "@type": "Person",
+    "name": "Louie Dela Cruz",
+    "url": "https://louieva.github.io/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How much do missed calls cost a small business?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Missed calls a month, times the share that are new enquiries, times your win rate, times your average job value. The calculator does this for you."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I stop losing jobs from missed calls?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Set up missed call text back so every missed caller gets a text within seconds and can reply to you. GoHighLevel can do this automatically."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F7F3EC; --ink:#13202F; --text:#2B3441; --muted:#5B6370; --rule:#D9D1C4;
+  --blue:#2851C8; --peach:#EFD8C3; --peach-deep:#E4C3A6;
+  --display:'Bricolage Grotesque', Georgia, serif; --body:Inter, system-ui, sans-serif; --hand:Caveat, cursive;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--ink);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:var(--blue)}
+h1,h2,h3{font-family:var(--display);color:var(--ink);margin:0;font-weight:700;letter-spacing:-0.02em;line-height:1.05}
+p{margin:0}
+ul{margin:0;padding:0}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 14px;z-index:10}
+.skip:focus{left:8px}
+.hand{font-family:var(--hand);font-weight:600;color:var(--blue);font-size:28px;line-height:1}
+
+/* buttons: one real button style, everything else is a text link */
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:14px 28px;border-radius:999px;background:var(--ink);color:#fff;font-weight:600;font-size:16px;text-decoration:none;transition:background .2s}
+.btn:hover{background:var(--blue);color:#fff}
+.more{font-weight:600;color:var(--ink);display:inline-flex;align-items:center;min-height:44px}
+
+/* header */
+.top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 32px;padding-top:28px;padding-bottom:28px}
+.name{font-family:var(--display);font-weight:800;font-size:22px;color:var(--ink);text-decoration:none;letter-spacing:-0.02em}
+.top nav{display:flex;flex-wrap:wrap;gap:6px 28px;font-size:15px}
+.top nav a{text-decoration:none;color:var(--muted);min-height:44px;display:inline-flex;align-items:center}
+.top nav a:hover{color:var(--ink)}
+.top nav a.call{color:var(--ink);font-weight:600;text-decoration:underline}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;align-items:center;padding-top:20px;padding-bottom:40px}
+.hero h1{font-size:clamp(44px,6.4vw,84px);font-weight:800;letter-spacing:-0.035em;line-height:.98}
+.hero h1 .u{position:relative;white-space:nowrap}
+.hero h1 .u svg{position:absolute;left:-2%;bottom:-.12em;width:104%;height:.32em;overflow:visible}
+.hero .intro{margin-top:28px;font-size:19px;max-width:520px;color:var(--text)}
+.hero .go{margin-top:34px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px}
+.hero .proof{margin-top:34px;font-size:15px;color:var(--muted)}
+.hero .proof strong{color:var(--ink);font-weight:600}
+
+/* 3D stage (the only decorative piece on the page) */
+.stage-box{--s:1;height:calc(650px * var(--s));position:relative;perspective:1400px;display:flex;justify-content:center}
+.stage-scale{width:500px;height:640px;flex:none;transform-style:preserve-3d;transform-origin:top center;transform:scale(var(--s))}
+.stage{width:500px;height:640px;position:relative;transform-style:preserve-3d;transition:transform .25s ease-out}
+.sway{position:absolute;inset:0;transform-style:preserve-3d;animation:sway 9s ease-in-out infinite}
+.sun{position:absolute;left:40px;top:80px;width:420px;height:420px;border-radius:50%;background:var(--peach);transform:translateZ(-160px)}
+.orbit{position:absolute;left:270px;top:290px;width:0;height:0;transform-style:preserve-3d;animation:spin 26s linear infinite}
+.orbit span,.orbit b{position:absolute;left:0;top:0;transform-style:preserve-3d;display:block}
+.orbit i{position:absolute;left:-300px;top:-.85em;width:600px;text-align:center;font-style:normal;font-family:var(--display);font-weight:700;font-size:var(--lf,19px);color:var(--ink);letter-spacing:-0.01em;white-space:nowrap;animation:face 26s linear infinite}
+.orbit i::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--blue);margin-right:10px;vertical-align:middle}
+.person{position:absolute;left:110px;top:10px;width:280px;height:630px;animation:floaty 5.5s ease-in-out infinite}
+.person img{width:280px;height:630px;object-fit:contain;object-position:center top;filter:drop-shadow(0 28px 26px rgba(19,32,47,.22))}
+.note{position:absolute;right:-30px;top:400px;transform:translateZ(120px) rotate(-6deg);text-align:right}
+.note svg{display:block;margin:4px 0 0 auto}
+
+/* section rhythm */
+section{padding:96px 0}
+.sec-title{font-size:clamp(34px,4.4vw,54px);max-width:760px}
+.lead{margin-top:18px;font-size:19px;max-width:620px}
+
+/* services: an index with rules, no cards */
+.services{border-top:1px solid var(--rule)}
+.svc{display:grid;grid-template-columns:80px minmax(0,1fr) minmax(0,1.2fr);gap:12px 32px;padding:34px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.svc .no{font-family:var(--display);font-weight:500;font-size:18px;color:var(--muted)}
+.svc h3{font-size:30px}
+.svc p{color:var(--text)}
+.svc p + p{margin-top:10px;font-size:15px;color:var(--muted)}
+.svc-wrap{margin-top:56px}
+
+/* flow statement */
+.flow{background:var(--ink);color:#E6EAF0}
+.flow h2{color:#fff}
+.flow .line{margin-top:40px;font-family:var(--display);font-weight:500;font-size:clamp(26px,3.4vw,42px);line-height:1.35;color:#fff;max-width:1020px;letter-spacing:-0.015em}
+.flow .line em{font-style:normal;color:var(--peach)}
+.flow .line .arr{color:#7E8BA0;padding:0 .2em}
+.flow p.small{margin-top:28px;max-width:600px;color:#B8C2D0}
+
+/* pricing: columns split by rules */
+.price-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px}
+.cur{font-size:15px;color:var(--muted);display:flex;align-items:center;gap:2px}
+.cur button{min-height:44px;min-width:44px;padding:6px 10px;border:0;background:none;font:600 16px var(--body);color:var(--muted);cursor:pointer;text-decoration:none;border-bottom:2px solid transparent}
+.cur button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+body[data-cur="eur"] .gbp, body[data-cur="eur"] .aud,
+body[data-cur="gbp"] .eur, body[data-cur="gbp"] .aud,
+body[data-cur="aud"] .eur, body[data-cur="aud"] .gbp{display:none}
+.plans{margin-top:56px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink)}
+.plan{padding:32px 32px 8px;border-left:1px solid var(--rule);display:flex;flex-direction:column}
+.plan:first-child{border-left:0;padding-left:0}
+.plan:last-child{padding-right:0}
+.plan h3{font-size:28px}
+.plan .for{margin-top:6px;color:var(--muted);font-size:15px}
+.plan .amt{margin-top:26px;font-family:var(--display);font-weight:800;font-size:46px;color:var(--ink);letter-spacing:-0.03em;line-height:1}
+.plan .then{margin-top:8px;font-size:15px;color:var(--muted)}
+.plan .then b{font-family:var(--display);font-size:22px;color:var(--ink);font-weight:700}
+.plan ul{margin:26px 0 30px;list-style:none;display:flex;flex-direction:column;gap:10px;font-size:16px;flex-grow:1}
+.plan li{padding-left:22px;position:relative}
+.plan li::before{content:"";position:absolute;left:0;top:.7em;width:10px;height:2px;background:var(--ink)}
+.plan .hand{margin-top:14px;transform:rotate(-3deg);display:inline-block}
+.plan.pick h3{color:var(--blue)}
+.fine{margin-top:36px;font-size:14px;color:var(--muted);max-width:760px}
+
+/* agency comparison: plain table */
+.compare{margin-top:72px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:24px 56px;align-items:start}
+.compare h3{font-size:30px}
+.compare .sub{margin-top:12px;color:var(--muted);font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:14px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:500;color:var(--text);padding-right:20px}
+td{font-family:var(--display);font-weight:700;color:var(--ink);font-size:18px;white-space:nowrap;text-align:right}
+tr.you th,tr.you td{border-bottom:2px solid var(--ink);color:var(--blue)}
+.src{margin-top:12px;font-size:13px;color:var(--muted)}
+
+
+/* results: case studies as an editorial list */
+.cases{margin-top:56px;border-top:2px solid var(--ink)}
+.case{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);gap:10px 48px;padding:34px 0;border-bottom:1px solid var(--rule)}
+.case h3{font-size:30px}
+.case .what{margin-top:8px;font-size:15px;color:var(--muted)}
+.case p{font-size:17px}
+.case .win{margin-top:12px;font-family:var(--display);font-weight:700;font-size:22px;color:var(--blue);letter-spacing:-0.01em}
+
+/* testimonials: real Upwork reviews, set as type not cards */
+.words{background:#FFFFFF;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.big-quote{margin:48px 0 0;max-width:980px}
+.big-quote p{font-family:var(--display);font-weight:500;font-size:clamp(24px,2.8vw,34px);line-height:1.35;color:var(--ink);letter-spacing:-0.015em}
+.big-quote p::before{content:"\201C";display:block;font-size:110px;line-height:.6;color:var(--peach-deep);margin-bottom:10px}
+blockquote footer.who{margin-top:22px;font-size:15px;color:var(--muted);border-top:0;padding:0}
+blockquote .who strong{color:var(--ink);font-weight:600}
+.stars{color:#C9831F;letter-spacing:2px;margin-right:8px}
+.small-quotes{margin-top:56px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px;border-top:1px solid var(--rule);padding-top:40px}
+.small-quotes blockquote{margin:0}
+.small-quotes p{font-size:19px;line-height:1.6;color:var(--ink)}
+.on-upwork{margin-top:40px}
+
+/* video testimonials */
+.vids{margin-top:48px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 40px}
+.vid video{display:block;width:100%;aspect-ratio:16/9;background:#0E1724;border-radius:4px;object-fit:contain}
+.vid h3{margin-top:18px;font-size:22px}
+.vid .role{font-size:15px;color:var(--muted);margin-top:2px}
+.vid blockquote{margin:14px 0 0;font-size:17px;line-height:1.6;color:var(--ink)}
+.vid details{margin-top:10px;font-size:15px;color:var(--muted)}
+.vid summary{cursor:pointer;min-height:44px;display:inline-flex;align-items:center;font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.vid details p{margin-top:6px;line-height:1.7}
+.vid .fallback{display:none;margin-top:10px}
+.vid.nofile .fallback{display:block}
+.written{margin-top:72px;border-top:1px solid var(--rule);padding-top:8px}
+
+/* about: photo + letter */
+.about{background:var(--peach)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:72px;align-items:center}
+.photo{perspective:1200px;display:flex;justify-content:center}
+.tilt{position:relative;width:380px;max-width:100%;animation:tiltcard 11s ease-in-out infinite;transform-style:preserve-3d}
+.tilt img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:6px;box-shadow:0 40px 60px -32px rgba(19,32,47,.55)}
+.tilt::after{content:"";position:absolute;inset:0;border:2px solid var(--ink);border-radius:6px;transform:translateZ(-40px) translate(18px,18px)}
+.letter h2{font-size:clamp(34px,4vw,50px)}
+.letter p{margin-top:20px;font-size:18px;line-height:1.75;color:#2E2A26}
+.letter .kick{font-family:var(--hand);font-size:30px;color:#7A4A28;margin:0 0 6px}
+.letter .sig{margin-top:26px;font-size:46px;color:var(--ink);transform:rotate(-4deg);display:inline-block}
+.letter .facts{margin-top:28px;font-size:15px;color:#4A4038}
+
+/* faq: plain details list */
+.faq{margin-top:48px;border-top:2px solid var(--ink);max-width:900px}
+.faq details{border-bottom:1px solid var(--rule)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:24px;align-items:center;padding:24px 0;min-height:44px;font-family:var(--display);font-weight:700;font-size:22px;color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--body);font-weight:400;font-size:28px;color:var(--muted);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 26px;max-width:740px;color:var(--text)}
+
+/* closing */
+.end{padding:40px 0 0;overflow:hidden}
+.end .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:32px;align-items:end}
+.end h2{font-size:clamp(48px,7vw,96px);font-weight:800;letter-spacing:-0.04em;line-height:.95}
+.end p{margin-top:22px;font-size:19px;max-width:520px}
+.end .go{margin:34px 0 96px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+.end .me{position:relative;height:440px;display:flex;justify-content:center}
+.end .me::before{content:"";position:absolute;bottom:-90px;width:320px;height:320px;border-radius:50%;background:var(--peach)}
+.end .me div{position:relative;animation:floaty 5.5s ease-in-out infinite}
+.end .me img{height:440px;width:auto;filter:drop-shadow(0 20px 22px rgba(19,32,47,.2))}
+
+footer{border-top:1px solid var(--rule);padding:30px 0 40px;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px}
+footer a{color:var(--muted)}
+footer .find{display:flex;flex-wrap:wrap;gap:0 22px}
+
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes sway{0%,100%{transform:rotateY(-10deg) rotateX(2deg)}50%{transform:rotateY(10deg) rotateX(-2deg)}}
+@keyframes spin{from{transform:rotateX(-12deg) rotateY(0)}to{transform:rotateX(-12deg) rotateY(360deg)}}
+@keyframes face{from{transform:rotateY(0) rotateX(12deg)}to{transform:rotateY(-360deg) rotateX(12deg)}}
+@keyframes tiltcard{0%,100%{transform:rotateY(-10deg) rotateX(3deg)}50%{transform:rotateY(8deg) rotateX(-2deg)}}
+
+@media (max-width:900px){
+  .hero,.about .wrap,.compare,.end .wrap{grid-template-columns:minmax(0,1fr)}
+  .stage-box{--s:.66}
+  .note{display:none}
+  .plans{grid-template-columns:minmax(0,1fr)}
+  .plan,.plan:first-child,.plan:last-child{border-left:0;padding:32px 0 8px;border-bottom:1px solid var(--rule)}
+  .hero h1 .u{white-space:normal;text-decoration:underline;text-decoration-color:var(--blue);text-decoration-thickness:.07em;text-underline-offset:.14em;text-decoration-skip-ink:none}
+  .hero h1 .u svg{display:none}
+  .svc{grid-template-columns:48px minmax(0,1fr)}
+  .case,.small-quotes,.vids{grid-template-columns:minmax(0,1fr)}
+  .svc p:first-of-type{grid-column:2}
+  .svc .detail{grid-column:2}
+  .end .me{height:340px}
+  .end .me img{height:340px}
+  .about .wrap{gap:48px}
+  section{padding:72px 0}
+}
+@media (max-width:1100px) and (min-width:901px){
+  .stage-box{--s:.78}
+}
+@media (max-width:600px){
+  .wrap{padding:0 20px}
+  .top{padding-top:20px;padding-bottom:12px}
+  .top nav{gap:0 20px}
+  .stage-box{--s:.56}
+  .hero .intro,.lead,.end p{font-size:18px}
+  .svc{grid-template-columns:36px minmax(0,1fr);gap:8px 14px}
+  .svc h3,.case h3,.compare h3{font-size:26px}
+  .plan .amt{font-size:42px}
+  .compare tr{display:grid;grid-template-columns:minmax(0,1fr);border-bottom:1px solid var(--rule)}
+  .compare tr.you{border-bottom:2px solid var(--ink)}
+  .compare th,.compare td,.compare tr.you th,.compare tr.you td{border:0;padding:0}
+  .compare th{padding-top:14px}
+  .compare td{text-align:left;white-space:normal;padding:2px 0 14px}
+  .faq summary{font-size:20px}
+  section{padding:60px 0}
+  .end .go{margin-bottom:64px}
+}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+
+.crumbs{font-size:14px;color:var(--muted);padding-top:4px}
+.crumbs a{color:var(--muted)}
+.ph{padding-top:28px;padding-bottom:56px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center}
+.ph h1{font-size:clamp(38px,5.2vw,68px);font-weight:800;letter-spacing:-0.035em;line-height:1}
+.ph .intro{margin-top:24px;font-size:19px;max-width:600px}
+.ph .go{margin-top:30px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px}
+.ph .side{display:flex;justify-content:center}
+.ph .side .disc{position:relative;width:320px;height:420px}
+.ph .side .disc::before{content:"";position:absolute;left:0;right:0;bottom:0;height:320px;border-radius:50%;background:var(--peach)}
+.ph .side img{position:relative;height:420px;width:auto;margin:0 auto;filter:drop-shadow(0 20px 22px rgba(19,32,47,.2))}
+.prose{max-width:760px}
+.prose h2{font-size:clamp(28px,3.4vw,40px);margin:56px 0 0}
+.prose h3{font-size:24px;margin:34px 0 0}
+.prose p,.prose ul,.prose ol{margin-top:16px}
+.prose ul,.prose ol{padding-left:22px}
+.prose li{margin-top:8px}
+.prose table{margin-top:20px}
+.prose td{white-space:normal}
+.note-box{margin-top:28px;background:#fff;border:1px solid var(--rule);border-left:4px solid var(--blue);padding:20px 22px;border-radius:4px}
+.areas{display:flex;flex-wrap:wrap;gap:6px 22px}
+@media (max-width:900px){.ph{grid-template-columns:minmax(0,1fr)}.ph .side .disc{width:260px;height:340px}.ph .side .disc::before{height:260px}.ph .side img{height:340px}}
+@media (max-width:600px){.ph h1{font-size:36px}.prose td{font-size:16px}}
+</style>
+<style>
+.meta{margin-top:18px;font-size:15px;color:var(--muted)}
+.facts{margin-top:28px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink)}
+.facts div{padding:18px 18px 18px 0;border-bottom:1px solid var(--rule)}
+.facts b{display:block;font-family:var(--display);font-size:24px;color:var(--ink);line-height:1.15}
+.facts span{font-size:14px;color:var(--muted)}
+.win-box{margin-top:28px;background:var(--ink);color:#fff;padding:26px 28px;border-radius:4px}
+.win-box b{display:block;font-family:var(--display);font-size:clamp(26px,3vw,36px);line-height:1.15;color:#fff}
+.win-box span{display:block;margin-top:8px;color:#B8C2D0;font-size:16px}
+.author{margin-top:56px;display:grid;grid-template-columns:72px minmax(0,1fr);gap:18px;align-items:center;border-top:1px solid var(--rule);padding-top:28px}
+.author img{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top;background:var(--peach)}
+.author p{font-size:15px;color:var(--muted);margin:0}
+.author strong{color:var(--ink)}
+.list{margin-top:40px;border-top:2px solid var(--ink)}
+.item{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);gap:10px 48px;padding:30px 0;border-bottom:1px solid var(--rule)}
+.item h2,.item h3{font-size:28px}
+.item .what{margin-top:8px;font-size:15px;color:var(--muted)}
+.item .win{margin-top:12px;font-family:var(--display);font-weight:700;font-size:20px;color:var(--blue)}
+.item a.more{margin-top:8px}
+.related{margin-top:56px}
+.related h2{font-size:28px}
+.related ul{margin-top:14px;list-style:none;padding:0}
+.related li{border-bottom:1px solid var(--rule)}
+.related a{display:flex;min-height:52px;align-items:center;font-weight:600;text-decoration:none}
+.quote{margin-top:28px;border-left:4px solid var(--peach-deep);padding:4px 0 4px 20px;font-family:var(--display);font-size:22px;line-height:1.4;color:var(--ink)}
+.quote footer{border:0;padding:8px 0 0;font-family:var(--body);font-size:15px}
+@media (max-width:900px){.item{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){.facts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>.prose figure.lead-img{margin:0 0 8px}.prose figure.lead-img img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--rule)}</style>
+<style id="dd-css">
+.dd{position:relative}
+.dd summary{list-style:none;cursor:pointer;color:var(--muted);min-height:44px;display:inline-flex;align-items:center;gap:8px;font-size:15px}
+.dd summary::-webkit-details-marker{display:none}
+.dd summary::after{content:"";width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.dd[open] summary::after{transform:translateY(1px) rotate(-135deg)}
+.dd summary:hover,.dd[open] summary{color:var(--ink)}
+.dd-menu{position:absolute;left:-12px;top:100%;z-index:60;min-width:240px;background:#fff;border:1px solid var(--rule);border-radius:14px;box-shadow:0 16px 40px rgba(19,32,47,.14);padding:8px;display:grid}
+nav .dd-menu a{color:var(--ink);padding:8px 12px;border-radius:10px;min-height:44px;display:flex;align-items:center;text-decoration:none;font-weight:500}
+nav .dd-menu a:hover{background:var(--paper);color:var(--blue)}
+@media (max-width:700px){.dd[open]{flex-basis:100%}.dd-menu{position:static;box-shadow:none;margin:2px 0 8px;min-width:0}}
+</style>
+<script>document.addEventListener('click',function(e){document.querySelectorAll('details.dd[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open')})});document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('details.dd[open]').forEach(function(d){d.removeAttribute('open')})});</script>
+<style>
+.tool{margin-top:8px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:28px;align-items:start}
+.panel{background:#fff;border:1px solid var(--rule);border-radius:18px;padding:24px}
+.panel h2{font-size:24px;margin-bottom:16px}
+.field{display:block;margin-bottom:16px}
+.field>span{display:block;font-weight:600;color:var(--ink);font-size:15px;margin-bottom:6px}
+.field small{display:block;color:var(--muted);font-size:13px;margin-top:5px;line-height:1.45}
+.tool input,.tool select,.tool textarea{width:100%;min-height:48px;padding:10px 14px;border:1px solid #CFC6B8;border-radius:10px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+.tool textarea{min-height:86px;resize:vertical}
+.tool input:focus,.tool select:focus,.tool textarea:focus{outline:3px solid rgba(40,81,200,.25);border-color:var(--blue)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 12px}
+.result{background:var(--ink);color:#DCE3EC;border-radius:18px;padding:26px;position:sticky;top:16px}
+.result h2{color:#fff;font-size:20px}
+.result .big{margin-top:10px;font-family:var(--display);font-size:clamp(40px,5vw,60px);color:#fff;font-weight:800;line-height:1;letter-spacing:-0.03em}
+.result .tsub{margin-top:6px;font-size:15px;color:#B8C2D0}
+.result .rows{margin-top:18px;border-top:1px solid rgba(255,255,255,.16)}
+.result .rows div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:15px}
+.result .rows b{color:#fff;font-weight:600;text-align:right}
+.result .tnote{margin-top:14px;font-size:14px;color:#B8C2D0}
+.result .verdict{margin-top:12px;display:inline-block;padding:6px 14px;border-radius:999px;font-weight:600;font-size:15px}
+.v-good{background:#1FA855;color:#fff}.v-mid{background:#F2B33D;color:#13202F}.v-bad{background:#E0483E;color:#fff}
+.checks{list-style:none;padding:0;margin:16px 0 0}
+.checks li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:8px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:15px}
+.checks li b{color:#fff}
+.checks .ic{width:22px;height:22px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;margin-top:2px}
+.ic.ok{background:#1FA855;color:#fff}.ic.warn{background:#F2B33D;color:#13202F}.ic.bad{background:#E0483E;color:#fff}
+.yn{display:grid;gap:10px}
+.yn label{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;align-items:start;padding:12px 14px;border:1px solid #CFC6B8;border-radius:12px;cursor:pointer;background:#fff;font-size:15px}
+.yn input{width:20px;height:20px;min-height:0;margin:2px 0 0;accent-color:var(--blue)}
+.yn label:has(input:checked){border-color:var(--blue);background:#EEF2FC}
+.outbox{margin-top:14px;white-space:pre-wrap;background:#fff;color:var(--ink);border-radius:12px;padding:16px;font-size:15px;line-height:1.55;min-height:120px}
+.tbtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:999px;border:0;background:#fff;color:var(--ink);font:inherit;font-weight:600;font-size:15px;cursor:pointer;text-decoration:none}
+.tbtn:hover{background:var(--peach)}
+.share{margin-top:40px;padding:22px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center}
+.share strong{margin-right:6px;color:var(--ink)}
+.share a,.share button{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--ink);background:transparent;color:var(--ink);font:inherit;font-weight:600;font-size:15px;cursor:pointer;text-decoration:none}
+.share a:hover,.share button:hover{background:var(--ink);color:#fff}
+.tcards{margin-top:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.tcard{display:block;background:#fff;border:1px solid var(--rule);border-radius:18px;padding:22px;text-decoration:none;color:var(--text);transition:transform .15s,box-shadow .15s}
+.tcard:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(19,32,47,.1);color:var(--text)}
+.tcard h3{font-size:22px}
+.tcard p{margin-top:8px;font-size:15px;color:var(--muted)}
+.tcard span{display:inline-block;margin-top:14px;font-weight:600;color:var(--blue)}
+.tsec{margin-top:48px;padding:0}
+.tsec>h2{font-size:clamp(28px,3.4vw,40px)}
+.tsec>p{margin-top:8px;color:var(--muted);max-width:680px}
+@media (max-width:900px){.tool{grid-template-columns:minmax(0,1fr)}.result{position:static}}
+@media (max-width:600px){.two{grid-template-columns:minmax(0,1fr)}.panel,.result{padding:20px;border-radius:14px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+  <a class="name" href="/">Louie Dela Cruz</a>
+  <nav aria-label="Main">
+    <a href="/services/">Services</a>
+    <a href="/gohighlevel-for-tradies/">For tradies</a>
+    <a href="/case-studies/">Case studies</a>
+    <a href="/#pricing">Pricing</a>
+    <a href="/blog/">Blog</a>
+    <details class="dd">
+      <summary>VA Resources</summary>
+      <div class="dd-menu">
+        <a href="/tools/">Free VA tools</a>
+        <a href="/resources/">Free VA templates</a>
+        <a href="/skills/">Free VA skills courses</a>
+        <a href="/videos/">VA videos</a>
+      </div>
+    </details>
+    <a href="/#book">Book a call</a>
+    <a class="call" href="https://wa.me/639161904865?text=Hi%20Louie%2C%20I%20saw%20your%20website%20and%20want%20to%20chat%20about%20my%20business." rel="noopener" target="_blank">WhatsApp me</a>
+  </nav>
+</header>
+<main id="main">
+<div class="wrap">
+  <p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Free tools</a> / Missed call cost calculator</p>
+  <div class="tool-head" style="padding:22px 0 30px;max-width:820px">
+    <h1 style="font-size:clamp(36px,5vw,62px);font-weight:800;letter-spacing:-0.035em;line-height:1.02">Missed call cost calculator</h1>
+    <p class="intro" style="max-width:720px">Every missed call from a new customer is a job that might go to someone else. Enter your numbers and see what missed calls cost you each month and each year.</p>
+  </div>
+<div class="tool" id="mc">
+  <form class="panel" onsubmit="return false" aria-label="Your calls">
+    <h2>Your calls</h2>
+    <label class="field"><span>Currency</span><select id="cur"><option value="€">€ Euro</option><option value="£">£ Pound</option><option value="A$">A$ Australian dollar</option><option value="NZ$">NZ$ New Zealand dollar</option></select></label>
+    <label class="field"><span>Missed calls per week</span><input id="miss" type="number" inputmode="numeric" min="0" step="1" value="10"><small>Check your phone's call log for a normal week.</small></label>
+    <label class="field"><span>How many are new enquiries? (%)</span><input id="newp" type="number" inputmode="numeric" min="0" max="100" step="5" value="50"><small>The rest are suppliers, spam or existing customers.</small></label>
+    <label class="field"><span>How many enquiries do you usually win? (%)</span><input id="win" type="number" inputmode="numeric" min="0" max="100" step="5" value="30"><small>Your normal close rate when you do pick up.</small></label>
+    <label class="field"><span>Average job value</span><input id="job" type="number" inputmode="numeric" min="0" step="50" value="800"></label>
+  </form>
+  <div class="result" aria-live="polite">
+    <h2>What missed calls cost you</h2>
+    <div class="big" id="m-yr">0</div>
+    <div class="tsub">a year in jobs you could have won</div>
+    <div class="rows">
+      <div><span>New enquiries missed a month</span><b id="m-enq">0</b></div>
+      <div><span>Jobs lost a month</span><b id="m-jobs">0</b></div>
+      <div><span>Lost a month</span><b id="m-mo">0</b></div>
+    </div>
+    <p class="tnote">This assumes each missed caller rings someone else. Some will call back, so treat it as the top end.</p>
+    <p style="margin-top:16px;display:flex;flex-wrap:wrap;gap:10px"><a class="tbtn" href="/blog/missed-call-text-back/">How missed call text back works</a><a class="tbtn" href="/#book">Book a free call</a></p>
+  </div>
+</div>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  function f(c,n){return c+Math.round(n).toLocaleString('en-GB')}
+  function calc(){
+    var c=$('cur').value, m=+$('miss').value||0, np=(+$('newp').value||0)/100, w=(+$('win').value||0)/100, j=+$('job').value||0;
+    var enq=m*52/12*np, jobs=enq*w, mo=jobs*j;
+    $('m-enq').textContent=enq.toFixed(1); $('m-jobs').textContent=jobs.toFixed(1);
+    $('m-mo').textContent=f(c,mo); $('m-yr').textContent=f(c,mo*12);
+  }
+  document.querySelectorAll('#mc input,#mc select').forEach(function(e){e.addEventListener('input',calc);e.addEventListener('change',calc)});
+  calc();
+})();
+</script>
+<div class="prose">
+  <h2>How it works</h2>
+  <p>The maths is simple. Missed calls a week, times 52 weeks, divided by 12 months, gives your missed calls a month. The share that are new enquiries, times your usual win rate, gives the jobs you lose. Times your average job value gives the money.</p>
+  <h2>How to stop losing these jobs</h2>
+  <p>You can't answer every call when you're on a roof or with a customer. <a href="/blog/missed-call-text-back/">Missed call text back</a> in GoHighLevel sends the caller a text within seconds, so they reply to you instead of ringing the next business. I set this up as part of the <a href="/#pricing">Launch bundle</a> for trades and small businesses in the UK, Ireland, Australia and New Zealand.</p>
+</div>
+<div class="share"><strong>Share this free tool:</strong>
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https://louieva.github.io/tools/missed-call-cost-calculator/" target="_blank" rel="noopener">Facebook</a>
+  <a href="https://wa.me/?text=https://louieva.github.io/tools/missed-call-cost-calculator/" target="_blank" rel="noopener">WhatsApp</a>
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://louieva.github.io/tools/missed-call-cost-calculator/" target="_blank" rel="noopener">LinkedIn</a>
+  <button type="button" data-copy="https://louieva.github.io/tools/missed-call-cost-calculator/">Copy link</button>
+</div>
+<script>document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){var t=b.getAttribute('data-copy');(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Link copied'},function(){prompt('Copy this link:',t)});});});</script>
+<div class="prose"><h2>Questions</h2><h3>How much do missed calls cost a small business?</h3><p>Missed calls a month, times the share that are new enquiries, times your win rate, times your average job value. The calculator does this for you.</p><h3>How do I stop losing jobs from missed calls?</h3><p>Set up missed call text back so every missed caller gets a text within seconds and can reply to you. GoHighLevel can do this automatically.</p></div>
+  <div style="height:72px"></div>
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Louie Dela Cruz. GoHighLevel, Facebook ads, AI lead scraping, websites and landing pages for businesses in Ireland, the UK, Australia and New Zealand.</span>
+    <nav class="areas" aria-label="Areas">
+      <a href="/gohighlevel-expert-ireland/">Ireland</a>
+      <a href="/gohighlevel-expert-uk/">UK</a>
+      <a href="/gohighlevel-expert-australia/">Australia</a>
+      <a href="/gohighlevel-expert-new-zealand/">New Zealand</a>
+      <a href="/gohighlevel-setup-cost/">GoHighLevel setup cost</a>
+      <a href="/gohighlevel-for-tradies/">For tradies</a>
+      <a href="/case-studies/">Case studies</a>
+      <a href="/blog/">Blog</a>
+      <a href="/services/">Services</a>
+      <a href="/videos/">Videos</a>
+      <a href="/resources/">Free VA templates</a>
+      <a href="/tools/">Free VA tools</a>
+      <a href="/skills/">Free VA skills</a>
+      <a href="/sitemap/">Site map</a>
+    </nav>
+    <nav class="find" aria-label="Find me on">
+      <a href="https://www.linkedin.com/in/louie-ghl-expert" rel="me noopener" target="_blank">LinkedIn</a>
+      <a href="https://www.upwork.com/freelancers/~014944e2586fd3eac4" rel="me noopener" target="_blank">Upwork</a>
+      <a href="https://www.onlinejobs.ph/jobseekers/info/1032800" rel="me noopener" target="_blank">OnlineJobs.ph</a>
+      <a href="https://www.youtube.com/@ghlvalouie" rel="me noopener" target="_blank">YouTube</a>
+      <a href="mailto:louiedelacruz012417@gmail.com">louiedelacruz012417@gmail.com</a>
+    </nav>
+  </div>
+</footer>
+<!-- wa-float -->
+<style>
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:9999;display:flex;align-items:center;gap:10px;height:60px;padding:0 16px;border-radius:999px;background:#1FA855;color:#fff;text-decoration:none;font:600 15px/1 Inter,system-ui,sans-serif;box-shadow:0 8px 24px rgba(16,24,40,.22);opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .25s,transform .25s,background .2s}
+.wa-float.show{opacity:1;transform:none;pointer-events:auto}
+.wa-float:hover{background:#178A45;color:#fff}
+.wa-float:focus-visible{outline:3px solid #2851C8;outline-offset:3px}
+@media (max-width:640px){.wa-float{width:56px;height:56px;padding:0;justify-content:center;right:16px;bottom:16px}.wa-float span{display:none}}
+@media print{.wa-float{display:none}}
+@media (prefers-reduced-motion:reduce){.wa-float{transition:none}}
+</style>
+<a class="wa-float" href="https://wa.me/639161904865?text=Hi%20Louie%2C%20I%20saw%20your%20website%20and%20want%20to%20chat%20about%20my%20business." rel="noopener" target="_blank" aria-label="Message Louie on WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.07c-.24.68-1.42 1.3-1.96 1.35-.5.05-1.13.07-1.83-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.16-4.94-4.35-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.97 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.62-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/></svg><span>Message me on WhatsApp</span></a>
+<script>(function(){var b=document.querySelector('.wa-float');if(!b)return;function f(){b.classList.toggle('show',window.scrollY>500)}window.addEventListener('scroll',f,{passive:true});f();})();</script>
+<!-- /wa-float -->
+</body>
+</html>
