@@ -23,86 +23,88 @@
 <meta name="theme-color" content="#13202F">
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "WebPage",
-   "@id": "https://louieva.com/blog/shopify-to-gohighlevel-course-access/#page",
-   "url": "https://louieva.com/blog/shopify-to-gohighlevel-course-access/",
-   "name": "Shopify to GoHighLevel: Pull Orders In as Leads and Grant Course Access",
-   "description": "How to send Shopify bundle orders into GoHighLevel as leads and grant course access automatically, for course creators and coaches who sell on Shopify but deliver through GoHighLevel.",
-   "isPartOf": {
-    "@id": "https://louieva.com/#website"
-   },
-   "about": {
-    "@id": "https://louieva.com/#business"
-   },
-   "author": {
-    "@id": "https://louieva.com/#louie"
-   },
-   "inLanguage": "en"
-  },
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Home",
-     "item": "https://louieva.com/"
+      "@type": "WebPage",
+      "@id": "https://louieva.com/blog/shopify-to-gohighlevel-course-access/#page",
+      "url": "https://louieva.com/blog/shopify-to-gohighlevel-course-access/",
+      "name": "Shopify to GoHighLevel: Pull Orders In as Leads and Grant Course Access",
+      "description": "How to send Shopify bundle orders into GoHighLevel as leads and grant course access automatically, for course creators and coaches who sell on Shopify but deliver through GoHighLevel.",
+      "isPartOf": {
+        "@id": "https://louieva.com/#website"
+      },
+      "about": {
+        "@id": "https://louieva.com/#business"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Louie Dela Cruz",
+        "url": "https://louieva.com/"
+      },
+      "inLanguage": "en"
     },
     {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Blog",
-     "item": "https://louieva.com/blog/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://louieva.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://louieva.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Shopify to GoHighLevel course access",
+          "item": "https://louieva.com/blog/shopify-to-gohighlevel-course-access/"
+        }
+      ]
     },
     {
-     "@type": "ListItem",
-     "position": 3,
-     "name": "Shopify to GoHighLevel course access",
-     "item": "https://louieva.com/blog/shopify-to-gohighlevel-course-access/"
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does this need Zapier or Make?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not always. GoHighLevel can connect to Shopify directly for a lot of setups. A tool like Zapier or Make is useful when you need to map specific products or variants to specific tags, which gives you more control than a plain native connection."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the order has more than one product in it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The workflow needs to check which products were actually in the order, not just that an order happened. A bundle with two courses and a physical item should grant both courses, and a single-course order shouldn't grant the one it didn't pay for."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens on a refund or cancelled order?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can set the workflow to revoke access when Shopify marks an order refunded or cancelled. Test this with a real test order before relying on it, since the exact trigger depends on how the integration is set up."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the buyer need a GoHighLevel account to get access?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. They buy on Shopify like any other customer. GoHighLevel creates their contact and member record behind the scenes, so the only thing they see is the welcome email or text with their login."
+          }
+        }
+      ]
     }
-   ]
-  },
-  {
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "Does this need Zapier or Make?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Not always. GoHighLevel can connect to Shopify directly for a lot of setups. A tool like Zapier or Make is useful when you need to map specific products or variants to specific tags, which gives you more control than a plain native connection."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What if the order has more than one product in it?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The workflow needs to check which products were actually in the order, not just that an order happened. A bundle with two courses and a physical item should grant both courses, and a single-course order shouldn't grant the one it didn't pay for."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What happens on a refund or cancelled order?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "You can set the workflow to revoke access when Shopify marks an order refunded or cancelled. Test this with a real test order before relying on it, since the exact trigger depends on how the integration is set up."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Does the buyer need a GoHighLevel account to get access?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. They buy on Shopify like any other customer. GoHighLevel creates their contact and member record behind the scenes, so the only thing they see is the welcome email or text with their login."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
