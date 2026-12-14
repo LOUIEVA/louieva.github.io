@@ -57,13 +57,13 @@ section{padding:88px 0}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 
 /* top bar */
-.bar{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:20px;padding-bottom:20px}
 .logo{font-family:var(--display);font-weight:800;font-size:21px;color:var(--ink);letter-spacing:-.02em}
 .bar a.small{font-weight:600;font-size:15px;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:8px;min-height:44px}
 .bar a.small svg{color:var(--green)}
 
 /* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:32px;align-items:center;padding:24px 0 64px}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:32px;align-items:center;padding-top:24px;padding-bottom:64px}
 .hero h1{font-size:clamp(40px,5.6vw,72px);font-weight:800;letter-spacing:-.035em;line-height:1}
 .hero h1 em{font-style:normal;color:var(--blue)}
 .hero .sub{font-size:20px;max-width:560px;margin-top:22px}
@@ -158,6 +158,7 @@ footer a{color:var(--muted)}
 @media (max-width:900px){
   section{padding:64px 0}
   .hero{grid-template-columns:1fr;padding-bottom:40px}
+  .hero .sub{max-width:640px}
   .photo{height:380px;margin-top:8px}
   .photo .tag{font-size:13px;padding:10px 12px}.photo .tag b{font-size:19px}
   .grid,.vids,.offer{grid-template-columns:1fr}
@@ -169,6 +170,8 @@ footer a{color:var(--muted)}
   .wrap{padding:0 20px}
   .bar a.small span{display:none}
   .hero h1{font-size:40px}
+  .bar{padding-bottom:12px}
+  .logo{font-size:19px}
   .hero .sub{font-size:18px}
   .ctas .btn{width:100%}
   .photo{height:320px}
