@@ -127,8 +127,8 @@
     },
     {
       "@type": "Service",
-      "name": "GoHighLevel setup, Facebook ads and AI lead generation in New Zealand",
-      "serviceType": "GoHighLevel CRM setup, Facebook ads management, AI lead scraping, website design",
+      "name": "GoHighLevel setup, Facebook ads, websites and SEO in New Zealand",
+      "serviceType": "GoHighLevel CRM setup, Facebook ads management, SEO, website design",
       "provider": {
         "@id": "https://louieva.com/#business"
       },
@@ -430,6 +430,23 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 .vwatch{margin-top:18px;max-width:640px}
 </style>
 <style id="dd-css">
+.menu-btn{display:none}
+@media (max-width:760px){
+  .top{position:relative;align-items:center;flex-wrap:nowrap}
+  .menu-btn{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:48px;height:48px;padding:0 12px;border:1px solid var(--rule);border-radius:12px;background:#fff;cursor:pointer}
+  .menu-btn span{display:block;height:2px;width:100%;background:var(--ink);border-radius:2px;transition:transform .2s,opacity .2s}
+  .top.open .menu-btn span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .top.open .menu-btn span:nth-child(2){opacity:0}
+  .top.open .menu-btn span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  .top nav{display:none;position:absolute;left:16px;right:16px;top:100%;z-index:80;flex-direction:column;flex-wrap:nowrap;gap:0;background:#fff;border:1px solid var(--rule);border-radius:16px;box-shadow:0 18px 40px rgba(19,32,47,.16);padding:8px 16px}
+  .top.open nav{display:flex}
+  .top nav>a,.top nav .dd summary{min-height:48px;font-size:16px;color:var(--ink);border-bottom:1px solid var(--rule)}
+  .top nav>a:last-child{border-bottom:0}
+  .dd[open]{flex-basis:auto}
+  .top nav .dd{border-bottom:1px solid var(--rule)}
+  .top nav .dd summary{border-bottom:0;width:100%}
+}
+
 .dd{position:relative}
 .dd summary{list-style:none;cursor:pointer;color:var(--muted);min-height:44px;display:inline-flex;align-items:center;gap:8px;font-size:15px}
 .dd summary::-webkit-details-marker{display:none}
@@ -442,12 +459,14 @@ nav .dd-menu a:hover{background:var(--paper);color:var(--blue)}
 @media (max-width:700px){.dd[open]{flex-basis:100%}.dd-menu{position:static;box-shadow:none;margin:2px 0 8px;min-width:0}}
 </style>
 <script>document.addEventListener('click',function(e){document.querySelectorAll('details.dd[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open')})});document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('details.dd[open]').forEach(function(d){d.removeAttribute('open')})});</script>
+<script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.menu-btn');var h=document.querySelector('.top');if(!h)return;if(b){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');return}if(h.classList.contains('open')&&(!h.contains(e.target)||e.target.closest('nav a'))){h.classList.remove('open');var m=h.querySelector('.menu-btn');m.setAttribute('aria-expanded','false');m.setAttribute('aria-label','Open menu')}});</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="wrap top">
   <a class="name" href="/">Louie Dela Cruz</a>
-  <nav aria-label="Main">
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+  <nav aria-label="Main" id="main-nav">
     <a href="/services/">Services</a>
     <a href="/gohighlevel-for-tradies/">For tradies</a>
     <a href="/case-studies/">Case studies</a>
@@ -473,7 +492,7 @@ nav .dd-menu a:hover{background:var(--paper);color:var(--blue)}
 <div class="wrap ph">
   <div>
     <h1>GoHighLevel expert for New Zealand businesses</h1>
-    <p class="intro">I'm Louie, a HighLevel Certified Admin and Top Rated freelancer on Upwork. I set up GoHighLevel, run Facebook ads, build AI lead lists and AI agents, and design the website and landing pages for Kiwi tradies and small businesses in Auckland, Wellington, Christchurch, Hamilton, Tauranga, Dunedin and regional towns. Everything is done remotely, with calls booked in your hours.</p>
+    <p class="intro">I'm Louie, a HighLevel Certified Admin and Top Rated freelancer on Upwork. I set up GoHighLevel, run Facebook ads, build AI agents, design the website and landing pages, and handle your SEO for Kiwi tradies and small businesses in Auckland, Wellington, Christchurch, Hamilton, Tauranga, Dunedin and regional towns. Everything is done remotely, with calls booked in your hours.</p>
     <div class="go">
       <a class="btn" href="https://wa.me/639161904865?text=Hi%20Louie%2C%20I%20saw%20your%20website%20and%20want%20to%20chat%20about%20my%20business." rel="noopener" target="_blank">WhatsApp me</a>
       <a class="more" href="/#pricing">See the bundle prices &rarr;</a>
@@ -489,7 +508,7 @@ nav .dd-menu a:hover{background:var(--paper);color:var(--blue)}
 <li><b>GoHighLevel CRM</b>: pipelines, calendars, SMS and email follow-up, missed call text back and Google review requests, so no enquiry sits there waiting for someone to remember it.</li>
 <li><b>AI voice and chat agents</b>: GoHighLevel Voice AI answers your calls and books appointments, and Conversation AI replies on your website chat, SMS, Facebook, Instagram and WhatsApp, day and night.</li>
 <li><b>Facebook and Instagram ads</b>: campaigns and audiences for your region, Meta Pixel and conversion tracking, and lead forms that drop straight into GoHighLevel.</li>
-<li><b>AI lead scraping</b>: lists of businesses or people in your niche and region, cleaned, de-duplicated and loaded into GoHighLevel with tags.</li>
+<li><b>SEO</b>: keyword research, on-page and technical SEO, and your Google Business Profile set up and kept active, so people searching for what you do find you.</li>
 <li><b>Website and landing pages</b>: mobile-first pages with forms and booking, connected to GoHighLevel and set up for local SEO in New Zealand.</li>
 </ul>
 
@@ -501,7 +520,7 @@ nav .dd-menu a:hover{background:var(--paper);color:var(--blue)}
 <ul>
 <li><b>Launch</b>: A$1,990 one-off. Website up to 5 pages, 1 landing page, GoHighLevel CRM, pipeline, calendar, follow-up workflow and 30 days of support.</li>
 <li><b>Growth</b>: A$2,490 setup, then A$990 a month. Adds Facebook and Instagram ads, tracking, 3 more landing pages, nurture workflows and an AI chat agent.</li>
-<li><b>All In</b>: A$3,290 setup, then A$1,690 a month. Adds AI lead scraping (1,000 leads a month), outreach sequences, an AI voice receptionist, an AI super agent and a monthly report.</li>
+<li><b>All In</b>: A$3,290 setup, then A$1,690 a month. Adds SEO and Google Business Profile management, an AI voice receptionist, an AI super agent and a monthly report.</li>
 </ul>
 <p class="src">GST where applicable, your ad spend and your GoHighLevel subscription are paid separately.</p>
 <p>See the <a href="/#pricing">pricing section</a> or the <a href="/gohighlevel-setup-cost/">GoHighLevel setup cost guide</a>.</p>
@@ -523,7 +542,7 @@ nav .dd-menu a:hover{background:var(--paper);color:var(--blue)}
 
 <h2>Services for New Zealand businesses</h2>
 <p>Pick one or get them all as a bundle:</p>
-<ul><li><a href="/services/facebook-ads-management/">Facebook &amp; Instagram ads</a></li><li><a href="/services/ai-lead-scraping/">AI lead scraping</a></li><li><a href="/services/gohighlevel-crm-setup/">GoHighLevel CRM setup</a></li><li><a href="/services/website-design/">Website design</a></li><li><a href="/services/landing-pages-funnels/">Landing pages and funnels</a></li><li><a href="/services/ai-voice-chat-agents/">AI receptionist and chat agents</a></li><li><a href="/services/gohighlevel-va-support/">GoHighLevel VA and admin support</a></li></ul>
+<ul><li><a href="/services/facebook-ads-management/">Facebook &amp; Instagram ads</a></li><li><a href="/services/seo/">SEO</a></li><li><a href="/services/gohighlevel-crm-setup/">GoHighLevel CRM setup</a></li><li><a href="/services/website-design/">Website design</a></li><li><a href="/services/landing-pages-funnels/">Landing pages and funnels</a></li><li><a href="/services/ai-voice-chat-agents/">AI receptionist and chat agents</a></li><li><a href="/services/gohighlevel-va-support/">GoHighLevel VA and admin support</a></li></ul>
 <p>Read next: <a href="/blog/tradie-lead-generation-australia/">Tradie lead generation in Australia and NZ</a>, <a href="/blog/facebook-ads-for-tradies/">Facebook ads for tradies</a> and <a href="/blog/ai-receptionist-small-business/">AI receptionists for small businesses</a>.</p>
 
   </div></div>
@@ -549,7 +568,7 @@ nav .dd-menu a:hover{background:var(--paper);color:var(--blue)}
 </main>
 <footer>
   <div class="wrap">
-    <span>&copy; 2026 Louie Dela Cruz. GoHighLevel, Facebook ads, AI lead scraping, websites and landing pages for businesses in Ireland, the UK, Australia and New Zealand.</span>
+    <span>&copy; 2026 Louie Dela Cruz. GoHighLevel, Facebook ads, SEO, websites and landing pages for businesses in Ireland, the UK, Australia and New Zealand.</span>
     <nav class="areas" aria-label="Areas">
       <a href="/gohighlevel-expert-ireland/">Ireland</a>
       <a href="/gohighlevel-expert-uk/">UK</a>

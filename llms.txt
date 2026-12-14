@@ -1,10 +1,10 @@
 # Louie Dela Cruz, GoHighLevel Growth Bundle
 
-> Louie Dela Cruz is a HighLevel Certified Admin and Top Rated Upwork freelancer with 4 years of GoHighLevel experience. Based in the Philippines, he works Irish, UK and Australian business hours and sells a done-for-you growth bundle to small businesses: Facebook and Instagram ads, AI lead scraping, GoHighLevel CRM setup, website design, and landing pages and funnels.
+> Louie Dela Cruz is a HighLevel Certified Admin and Top Rated Upwork freelancer with 4 years of GoHighLevel experience. Based in the Philippines, he works Irish, UK and Australian business hours and sells a done-for-you growth bundle to small businesses: Facebook and Instagram ads, SEO, GoHighLevel CRM setup, website design, and landing pages and funnels.
 
 ## Services
 - Facebook and Instagram Ads: campaign and audience setup, Meta Pixel and conversion tracking, ad copy and creative, weekly optimisation.
-- AI Lead Scraping: lead lists by niche and location, cleaned, de-duplicated and imported into GoHighLevel with tags.
+- SEO: keyword research, on-page and technical SEO, and Google Business Profile setup and management, so local customers find the business on Google.
 - GoHighLevel CRM Setup: CRM, pipelines, calendars, SMS and email follow-up, missed call text back, review requests, AI chat agent.
 - Website Design: mobile-first websites with forms, booking and on-page SEO, connected to GoHighLevel.
 - Landing Pages and Funnels: offer, lead magnet, booking and opt-in pages with tracking.
@@ -13,7 +13,7 @@
 ## Prices (2026)
 - Launch: €1,190 / £990 / A$1,990 one-off. Website up to 5 pages, 1 landing page, GoHighLevel CRM, pipeline, calendar, follow-up workflow, 30 days support.
 - Growth: €1,490 / £1,290 / A$2,490 setup, then €590 / £490 / A$990 a month. Adds Facebook and Instagram ads management, tracking, 3 more landing pages, nurture workflows.
-- All In: €1,990 / £1,690 / A$3,290 setup, then €990 / £850 / A$1,690 a month. Adds AI lead scraping (1,000 leads a month), outreach sequences, AI chat agent, monthly report.
+- All In: €1,990 / £1,690 / A$3,290 setup, then €990 / £850 / A$1,690 a month. Adds SEO and Google Business Profile management, an AI voice receptionist, an AI super agent and a monthly report.
 - Ad spend, GoHighLevel subscription and VAT/GST are extra. Monthly plans: 3 month minimum, then month to month.
 
 ## Story
@@ -64,7 +64,7 @@ Laid off from a BPO job during the pandemic, Louie was introduced to GoHighLevel
 
 ## Service pages
 - [Facebook & Instagram ads](https://louieva.com/services/facebook-ads-management/)
-- [AI lead scraping](https://louieva.com/services/ai-lead-scraping/)
+- [SEO](https://louieva.com/services/seo/)
 - [GoHighLevel CRM setup](https://louieva.com/services/gohighlevel-crm-setup/)
 - [Website design](https://louieva.com/services/website-design/)
 - [Landing pages and funnels](https://louieva.com/services/landing-pages-funnels/)
@@ -134,7 +134,7 @@ Louie Dela Cruz runs free GoHighLevel and virtual assistant training in Tagalog 
 ## Ireland services
 - [Website design in Ireland for small businesses and trades](https://louieva.com/website-design-ireland/): Website design for Irish small businesses and trades: what websites cost in Ireland, what's included (tap-to-call, WhatsApp, quote forms, local SEO) and euro prices from €1,190.
 - [Facebook ads in Ireland that bring enquiries, not likes](https://louieva.com/facebook-ads-ireland/): Facebook and Instagram lead ads for Irish small businesses and trades, with a real Irish result (13 leads at €5.48), what's included and euro prices.
-- [Lead generation in Ireland for small businesses and trades](https://louieva.com/lead-generation-ireland/): Lead generation for Irish small businesses and trades: Facebook ads, Google profile, websites, past customers and AI lead lists, with fast follow-up and euro prices.
+- [Lead generation in Ireland for small businesses and trades](https://louieva.com/lead-generation-ireland/): Lead generation for Irish small businesses and trades: Facebook ads, Google profile, websites, past customers and SEO, with fast follow-up and euro prices.
 - [A CRM for small businesses in Ireland, set up and run for you](https://louieva.com/crm-for-small-business-ireland/): CRM setup for Irish small businesses and trades: one inbox for calls, WhatsApp and Facebook, quote follow-up, bookings and reviews, set up and run for you, with euro prices.
 - [An AI receptionist for Irish small businesses that answers every call](https://louieva.com/ai-receptionist-ireland/): AI receptionist for Irish small businesses and trades: answers every call, books visits and sends transcripts, works on Irish numbers, with UK and franchise case studies and euro prices.
 - [Google Ads in Ireland that count real leads, not clicks](https://louieva.com/google-ads-ireland/): Google Ads for Irish small businesses with tracking based on real leads: what's included, a real case where 330 reported conversions were only 113 leads, and how pricing works.
