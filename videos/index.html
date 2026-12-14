@@ -722,6 +722,14 @@ nav .dd-menu a:hover{background:var(--paper);color:var(--blue)}
 </style>
 <script>document.addEventListener('click',function(e){document.querySelectorAll('details.dd[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open')})});document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('details.dd[open]').forEach(function(d){d.removeAttribute('open')})});</script>
 <script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.menu-btn');var h=document.querySelector('.top');if(!h)return;if(b){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');return}if(h.classList.contains('open')&&(!h.contains(e.target)||e.target.closest('nav a'))){h.classList.remove('open');var m=h.querySelector('.menu-btn');m.setAttribute('aria-expanded','false');m.setAttribute('aria-label','Open menu')}});</script>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','2244838792777377');fbq('track','PageView');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a||!window.fbq)return;var h=a.getAttribute('href')||'';if(/wa\.me\//.test(h))fbq('track','Contact');else if(h==='#book'||/\/#book$/.test(h)||/calendar\.google\.com\/calendar\/appointments/.test(h))fbq('track','Schedule');});
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2244838792777377&ev=PageView&noscript=1" alt=""></noscript>
+<!-- End Meta Pixel -->
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
