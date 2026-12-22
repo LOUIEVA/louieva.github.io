@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<title>Quote Follow-Up Calculator: Revenue From Chasing Quotes</title>
+<meta name="description" content="See how much extra work you would win each month and year by following up every quote. Enter your quotes, win rate and average job value.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Louie Dela Cruz">
+<link rel="canonical" href="https://louieva.com/calculators/quote-follow-up-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Louie Dela Cruz">
+<meta property="og:title" content="Quote Follow-Up Calculator: Revenue From Chasing Quotes">
+<meta property="og:description" content="See how much extra work you would win each month and year by following up every quote. Enter your quotes, win rate and average job value.">
+<meta property="og:url" content="https://louieva.com/calculators/quote-follow-up-calculator/">
+<meta property="og:image" content="https://louieva.com/images/og-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://louieva.com/images/og-share.jpg">
+<meta name="theme-color" content="#13202F">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://louieva.com/calculators/quote-follow-up-calculator/#app",
+      "name": "Quote follow-up calculator: what chasing quotes is worth",
+      "url": "https://louieva.com/calculators/quote-follow-up-calculator/",
+      "description": "See how much extra work you would win each month and year by following up every quote. Enter your quotes, win rate and average job value.",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "author": {
+        "@id": "https://louieva.com/#louie"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://louieva.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Free calculators",
+          "item": "https://louieva.com/calculators/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Quote follow-up calculator",
+          "item": "https://louieva.com/calculators/quote-follow-up-calculator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many times should I follow up a quote?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Two to four times over about two weeks works for most trades: a quick check-in after two days, something useful around day five to seven, and a last check-in around day ten to fourteen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can quote follow-up be automated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A CRM like GoHighLevel can send follow-up texts and emails on a schedule and stop as soon as the customer replies."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>.prose figure.lead-img{margin:0 0 8px}.prose figure.lead-img img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--rule)}</style>
+<script>document.addEventListener('click',function(e){document.querySelectorAll('details.dd[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open')})});document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('details.dd[open]').forEach(function(d){d.removeAttribute('open')})});</script>
+<style>
+.tool{margin-top:8px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:28px;align-items:start}
+.panel{background:#fff;border:1px solid var(--rule);border-radius:18px;padding:24px}
+.panel h2{font-size:24px;margin-bottom:16px}
+.field{display:block;margin-bottom:16px}
+.field>span{display:block;font-weight:600;color:var(--ink);font-size:15px;margin-bottom:6px}
+.field small{display:block;color:var(--muted);font-size:13px;margin-top:5px;line-height:1.45}
+.tool input,.tool select,.tool textarea{width:100%;min-height:48px;padding:10px 14px;border:1px solid #CFC6B8;border-radius:10px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+.tool textarea{min-height:86px;resize:vertical}
+.tool input:focus,.tool select:focus,.tool textarea:focus{outline:3px solid rgba(40,81,200,.25);border-color:var(--blue)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 12px}
+.result{background:var(--ink);color:#DCE3EC;border-radius:18px;padding:26px;position:sticky;top:16px}
+.result h2{color:#fff;font-size:20px}
+.result .big{margin-top:10px;font-family:var(--display);font-size:clamp(40px,5vw,60px);color:#fff;font-weight:800;line-height:1;letter-spacing:-0.03em}
+.result .tsub{margin-top:6px;font-size:15px;color:#B8C2D0}
+.result .rows{margin-top:18px;border-top:1px solid rgba(255,255,255,.16)}
+.result .rows div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:15px}
+.result .rows b{color:#fff;font-weight:600;text-align:right}
+.result .tnote{margin-top:14px;font-size:14px;color:#B8C2D0}
+.result .verdict{margin-top:12px;display:inline-block;padding:6px 14px;border-radius:999px;font-weight:600;font-size:15px}
+.v-good{background:#1FA855;color:#fff}.v-mid{background:#F2B33D;color:#13202F}.v-bad{background:#E0483E;color:#fff}
+.checks{list-style:none;padding:0;margin:16px 0 0}
+.checks li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:8px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:15px}
+.checks li b{color:#fff}
+.checks .ic{width:22px;height:22px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;margin-top:2px}
+.ic.ok{background:#1FA855;color:#fff}.ic.warn{background:#F2B33D;color:#13202F}.ic.bad{background:#E0483E;color:#fff}
+.yn{display:grid;gap:10px}
+.yn label{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;align-items:start;padding:12px 14px;border:1px solid #CFC6B8;border-radius:12px;cursor:pointer;background:#fff;font-size:15px}
+.yn input{width:20px;height:20px;min-height:0;margin:2px 0 0;accent-color:var(--blue)}
+.yn label:has(input:checked){border-color:var(--blue);background:#EEF2FC}
+.outbox{margin-top:14px;white-space:pre-wrap;background:#fff;color:var(--ink);border-radius:12px;padding:16px;font-size:15px;line-height:1.55;min-height:120px}
+.tbtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:999px;border:0;background:#fff;color:var(--ink);font:inherit;font-weight:600;font-size:15px;cursor:pointer;text-decoration:none}
+.tbtn:hover{background:var(--peach)}
+.share{margin-top:40px;padding:22px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center}
+.share strong{margin-right:6px;color:var(--ink)}
+.share a,.share button{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--ink);background:transparent;color:var(--ink);font:inherit;font-weight:600;font-size:15px;cursor:pointer;text-decoration:none}
+.share a:hover,.share button:hover{background:var(--ink);color:#fff}
+.tcards{margin-top:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.tcard{display:block;background:#fff;border:1px solid var(--rule);border-radius:18px;padding:22px;text-decoration:none;color:var(--text);transition:transform .15s,box-shadow .15s}
+.tcard:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(19,32,47,.1);color:var(--text)}
+.tcard h3{font-size:22px}
+.tcard p{margin-top:8px;font-size:15px;color:var(--muted)}
+.tcard span{display:inline-block;margin-top:14px;font-weight:600;color:var(--blue)}
+.tsec{margin-top:48px;padding:0}
+.tsec>h2{font-size:clamp(28px,3.4vw,40px)}
+.tsec>p{margin-top:8px;color:var(--muted);max-width:680px}
+.howto{margin-top:8px}.howto h2{margin-top:48px}
+.vgrid{margin-top:20px;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.vcard{display:block;background:#fff;border:1px solid var(--rule);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--ink)}
+.vcard img{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--peach)}
+.vcard .vk{display:block;margin:12px 16px 0;font-size:13px;font-weight:600;color:var(--blue)}
+.vcard b{display:block;margin:4px 16px 16px;font-size:16px;line-height:1.35}
+.vcard:hover b{color:var(--blue)}
+@media (max-width:900px){.tool{grid-template-columns:minmax(0,1fr)}.result{position:static}}
+@media (max-width:600px){.two{grid-template-columns:minmax(0,1fr)}.panel,.result{padding:20px;border-radius:14px}}
+</style>
+<script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.menu-btn');var h=document.querySelector('.top');if(!h)return;if(b){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');return}if(h.classList.contains('open')&&(!h.contains(e.target)||e.target.closest('nav a'))){h.classList.remove('open');var m=h.querySelector('.menu-btn');m.setAttribute('aria-expanded','false');m.setAttribute('aria-label','Open menu')}});</script>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','2244838792777377');fbq('track','PageView');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a||!window.fbq)return;var h=a.getAttribute('href')||'';if(/wa\.me\//.test(h))fbq('track','Contact');else if(h==='#book'||/\/#book$/.test(h)||/calendar\.google\.com\/calendar\/appointments/.test(h))fbq('track','Schedule');});
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2244838792777377&ev=PageView&noscript=1" alt=""></noscript>
+<!-- End Meta Pixel -->
+<link rel="preload" href="/assets/fonts/archivo-var.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=7">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+  <a class="name" href="/">Louie Dela Cruz</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+  <nav aria-label="Main" id="main-nav">
+    <a href="/services/">Services</a>
+    <details class="dd">
+      <summary>Trades</summary>
+      <div class="dd-menu">
+        <a href="/marketing-for-fencing-contractors-ireland/">Fencing contractors</a>
+        <a href="/marketing-for-gate-installers-ireland/">Gate installers</a>
+        <a href="/marketing-for-roofers-ireland/">Roofers</a>
+        <a href="/marketing-for-painters-ireland/">Painters and decorators</a>
+        <a href="/marketing-for-landscapers-ireland/">Landscapers</a>
+        <a href="/website-design-for-tradesmen-ireland/">Websites for tradesmen</a>
+        <a href="/facebook-ads-for-tradesmen-ireland/">Facebook ads for tradesmen</a>
+        <a href="/gohighlevel-for-tradies/">GoHighLevel for tradies</a>
+        <a href="/calculators/">Free marketing calculators</a>
+      </div>
+    </details>
+    <a href="/case-studies/">Results</a>
+    <a href="/#pricing">Pricing</a>
+    <a href="/blog/">Blog</a>
+    <details class="dd">
+      <summary>For VAs</summary>
+      <div class="dd-menu">
+        <a href="/va/">VA guides</a>
+        <a href="/tools/">Free VA tools</a>
+        <a href="/resources/">Free VA templates</a>
+        <a href="/skills/">Free VA skills courses</a>
+        <a href="/videos/">VA videos</a>
+      </div>
+    </details>
+    <a href="/#book">Book a call</a>
+    <a class="call" href="https://wa.me/639161904865?text=Hi%20Louie%2C%20I%20saw%20your%20website%20and%20want%20to%20chat%20about%20my%20business." rel="noopener" target="_blank">WhatsApp me</a>
+  </nav>
+</header>
+<main id="main">
+<div class="wrap">
+  <p class="crumbs"><a href="/">Home</a> / <a href="/calculators/">Free calculators</a> / Quote follow-up calculator</p>
+  <div class="tool-head" style="padding:22px 0 30px;max-width:820px">
+    <p class="kicker">Free calculator</p>
+    <h1 style="margin-top:14px;font-size:clamp(40px,5.4vw,72px);font-weight:900;font-stretch:72%;line-height:.95">Quote follow-up calculator: what chasing quotes is worth</h1>
+    <p class="intro" style="max-width:720px">Plenty of customers ask three businesses for a price and go with whoever follows up. If you send quotes and wait, some of those jobs go to someone else. Enter your numbers to see what a few more wins a month adds up to.</p>
+  </div>
+<div class="tool" id="calc">
+  <form class="panel" onsubmit="return false" aria-label="Your numbers">
+    <h2>Your numbers</h2>
+    <label class="field"><span>Currency</span><select id="cur"><option value="€">€ Euro</option><option value="£">£ Pound</option><option value="A$">A$ Australian dollar</option><option value="NZ$">NZ$ New Zealand dollar</option></select></label><label class="field"><span>Quotes you send a month</span><input id="q" type="number" inputmode="decimal" min="0" step="1" value="20"></label><label class="field"><span>Quotes you win now (%)</span><input id="w" type="number" inputmode="decimal" min="0" max="100" step="1" value="25"></label><label class="field"><span>Extra quotes won with follow-up (percentage points)</span><input id="x" type="number" inputmode="decimal" min="0" max="100" step="1" value="5"><small>Even 5 more in every 100 quotes adds up. Pick a number you believe.</small></label><label class="field"><span>Average job value</span><input id="job" type="number" inputmode="decimal" min="0" step="50" value="1800"></label>
+  </form>
+  <div class="result" aria-live="polite">
+    <h2>What follow-up is worth</h2>
+    <div class="big" id="r-yr">0</div>
+    <div class="tsub">extra work a year</div>
+    <div class="rows">
+      <div><span>Jobs won a month now</span><b id="r-now">0</b></div>
+      <div><span>Jobs won a month with follow-up</span><b id="r-new">0</b></div>
+      <div><span>Extra work a month</span><b id="r-mo">0</b></div>
+    </div>
+    <p class="tnote">Follow-up can be automatic: a text on day 2, an email on day 5, a check-in on day 10, stopping as soon as they reply.</p>
+    <p style="margin-top:16px;display:flex;flex-wrap:wrap;gap:10px"><a class="tbtn" href="/blog/quote-follow-up-for-tradies/">Follow-up messages to use</a><a class="tbtn" href="/#book">Book a call</a></p>
+  </div>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};function v(i){return +$(i).value||0}function f(c,n){return (n<0?'-':'')+c+Math.round(Math.abs(n)).toLocaleString('en-GB')}
+function calc(){var c=$('cur').value,q=v('q'),w=v('w')/100,x=v('x')/100,j=v('job');
+var now=q*w,nw=q*Math.min(1,w+x),mo=(nw-now)*j;
+$('r-now').textContent=now.toFixed(1);$('r-new').textContent=nw.toFixed(1);$('r-mo').textContent=f(c,mo);$('r-yr').textContent=f(c,mo*12);}
+document.querySelectorAll('#calc input,#calc select').forEach(function(e){e.addEventListener('input',calc);e.addEventListener('change',calc)});
+calc();
+})();
+</script>
+<div class="prose">
+<h2>How it works</h2>
+<p>Quotes a month times your win rate gives the jobs you win now. Add the extra percentage points from following up, and the difference times your average job value is the extra work a month.</p>
+<h2>A simple follow-up plan</h2>
+<ol><li><b>Same day:</b> send the quote and say when you'll check in.</li>
+<li><b>Day 2:</b> a short text: "Any questions on the quote?"</li>
+<li><b>Day 5 to 7:</b> something useful: photos of a similar job, your guarantee, when you can start.</li>
+<li><b>Day 10 to 14:</b> a last friendly check-in, then stop.</li></ol>
+<p>In GoHighLevel this runs on its own and stops the moment they reply. The messages I use are in <a href="/blog/quote-follow-up-for-tradies/">quote follow-up for tradies</a>.</p>
+<div class="note-box"><b>Want these numbers working for you?</b> I set up the ads, website, CRM and follow-up as one system for trades and small businesses. <a href="https://wa.me/639161904865?text=Hi%20Louie%2C%20I%20saw%20your%20website%20and%20want%20to%20chat%20about%20my%20business." rel="noopener" target="_blank">Message me on WhatsApp</a> or <a href="/#book">book a call</a>.</div>
+<div class="related"><h2>Read next</h2><ul><li><a href="/blog/quote-follow-up-for-tradies/">Quote Follow-Up for Tradies: Win More Jobs &rarr;</a></li><li><a href="/crm-for-small-business-ireland/">CRM for Small Business in Ireland: Set Up and Run for You &rarr;</a></li><li><a href="/gohighlevel-for-tradies/">GoHighLevel for Tradies: CRM, Website &amp; More Jobs &rarr;</a></li><li><a href="/calculators/">All free calculators &rarr;</a></li></ul></div>
+</div>
+<div class="share"><strong>Share this free tool:</strong>
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https://louieva.com/calculators/quote-follow-up-calculator/" target="_blank" rel="noopener">Facebook</a>
+  <a href="https://wa.me/?text=https://louieva.com/calculators/quote-follow-up-calculator/" target="_blank" rel="noopener">WhatsApp</a>
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://louieva.com/calculators/quote-follow-up-calculator/" target="_blank" rel="noopener">LinkedIn</a>
+  <button type="button" data-copy="https://louieva.com/calculators/quote-follow-up-calculator/">Copy link</button>
+</div>
+<script>document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){var t=b.getAttribute('data-copy');(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Link copied'},function(){prompt('Copy this link:',t)});});});</script>
+<div class="prose"><h2>Questions</h2><h3>How many times should I follow up a quote?</h3><p>Two to four times over about two weeks works for most trades: a quick check-in after two days, something useful around day five to seven, and a last check-in around day ten to fourteen.</p><h3>Can quote follow-up be automated?</h3><p>Yes. A CRM like GoHighLevel can send follow-up texts and emails on a schedule and stop as soon as the customer replies.</p></div>
+  <div style="height:72px"></div>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="f-top">
+      <div class="f-brand">
+        <a class="name" href="/">Louie Dela Cruz</a>
+        <p>Facebook ads, websites, SEO and GoHighLevel CRM for trades and small businesses in Ireland, the UK, Australia and New Zealand.</p>
+        <div class="f-cta">
+          <a class="btn wa" href="https://wa.me/639161904865?text=Hi%20Louie%2C%20I%20saw%20your%20website%20and%20want%20to%20chat%20about%20my%20business." rel="noopener" target="_blank">WhatsApp me</a>
+          <a class="f-mail" href="mailto:louiedelacruz012417@gmail.com">louiedelacruz012417@gmail.com</a>
+        </div>
+      </div>
+      <div class="fcol"><p class="fh">Services</p><ul><li><a href="/services/">All services</a></li><li><a href="/facebook-ads-ireland/">Facebook ads</a></li><li><a href="/website-design-ireland/">Website design</a></li><li><a href="/digital-marketing-ireland/">Digital marketing and SEO</a></li><li><a href="/google-ads-ireland/">Google Ads</a></li><li><a href="/crm-for-small-business-ireland/">CRM for small business</a></li><li><a href="/ai-receptionist-ireland/">AI receptionist</a></li><li><a href="/gohighlevel-setup-cost/">GoHighLevel setup cost</a></li><li><a href="/#pricing">Pricing</a></li><li><a href="/calculators/">Free calculators</a></li></ul></div>
+      <div class="fcol"><p class="fh">Trades in Ireland</p><ul><li><a href="/marketing-for-fencing-contractors-ireland/">Fencing contractors</a></li><li><a href="/marketing-for-gate-installers-ireland/">Gate installers</a></li><li><a href="/marketing-for-roofers-ireland/">Roofers</a></li><li><a href="/marketing-for-painters-ireland/">Painters and decorators</a></li><li><a href="/marketing-for-landscapers-ireland/">Landscapers</a></li><li><a href="/website-design-for-tradesmen-ireland/">Websites for tradesmen</a></li><li><a href="/facebook-ads-for-tradesmen-ireland/">Facebook ads for tradesmen</a></li><li><a href="/lead-generation-ireland/">Lead generation Ireland</a></li><li><a href="/gohighlevel-for-tradies/">GoHighLevel for tradies</a></li></ul></div>
+      <div class="fcol"><p class="fh">Where I work</p><ul><li><a href="/gohighlevel-expert-ireland/">Ireland</a></li><li><a href="/gohighlevel-expert-uk/">United Kingdom</a></li><li><a href="/gohighlevel-expert-australia/">Australia</a></li><li><a href="/gohighlevel-expert-new-zealand/">New Zealand</a></li></ul></div>
+      <div class="fcol"><p class="fh">For VAs</p><ul><li><a href="/va/">VA guides</a></li><li><a href="/tools/">Free VA tools</a></li><li><a href="/resources/">Free VA templates</a></li><li><a href="/skills/">Free VA skills</a></li><li><a href="/videos/">Videos</a></li></ul></div>
+    </div>
+    <div class="f-bottom">
+      <p>&copy; 2026 Louie Dela Cruz</p>
+      <nav aria-label="More">
+        <a href="/case-studies/">Case studies</a><a href="/blog/">Blog</a><a href="/sitemap/">Site map</a>
+      </nav>
+      <nav aria-label="Find me on" class="f-social">
+        <a href="https://www.linkedin.com/in/louie-ghl-expert" rel="noopener" target="_blank">LinkedIn</a><a href="https://www.upwork.com/freelancers/~014944e2586fd3eac4" rel="noopener" target="_blank">Upwork</a><a href="https://www.onlinejobs.ph/jobseekers/info/1032800" rel="noopener" target="_blank">OnlineJobs.ph</a><a href="https://www.youtube.com/@ghlvalouie" rel="noopener" target="_blank">YouTube</a><a href="https://medium.com/@personalngm0" rel="noopener" target="_blank">Medium</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+<!-- wa-float -->
+<a class="wa-float" href="https://wa.me/639161904865?text=Hi%20Louie%2C%20I%20saw%20your%20website%20and%20want%20to%20chat%20about%20my%20business." rel="noopener" target="_blank" aria-label="Message Louie on WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.07c-.24.68-1.42 1.3-1.96 1.35-.5.05-1.13.07-1.83-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.16-4.94-4.35-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.97 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.62-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/></svg><span>Message me on WhatsApp</span></a>
+<script>(function(){var b=document.querySelector('.wa-float');if(!b)return;function f(){b.classList.toggle('show',window.scrollY>500)}window.addEventListener('scroll',f,{passive:true});f();})();</script>
+<!-- /wa-float -->
+</body>
+</html>

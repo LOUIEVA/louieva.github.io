@@ -468,3 +468,4 @@ blockquote .who strong{color:var(--ink);font-weight:700}
   *,*::before,*::after{animation:none !important;transition:none !important}
   html{scroll-behavior:auto}
 }
+.tool-head .intro{margin-top:20px;font-size:19px}
