@@ -213,13 +213,26 @@ body[data-cur="eur"] .gbp,body[data-cur="eur"] .aud,
 body[data-cur="gbp"] .eur,body[data-cur="gbp"] .aud,
 body[data-cur="aud"] .eur,body[data-cur="aud"] .gbp{display:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* call request form */
+.req{margin:36px auto 0;max-width:720px;background:#fff;border-radius:20px;box-shadow:0 18px 50px rgba(19,32,47,.12);padding:32px;text-align:left}
+.req form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.req form[hidden]{display:none}
+.req label{display:block;font-weight:600;font-size:15px;color:var(--ink)}
+.req input,.req select{display:block;width:100%;min-height:52px;margin-top:6px;padding:12px 14px;border:1.5px solid #8A919C;border-radius:12px;background:#fff;color:var(--ink);font:400 17px/1.4 var(--body)}
+.req [aria-invalid=true]{border-color:#B3261E}
+.req .btn{grid-column:1/-1;border:0;cursor:pointer;font-family:var(--body);background:#157A3C}
+.req .btn:hover{background:#0F5E2D}
+.req .note,.req .err{grid-column:1/-1;font-size:15px;color:var(--muted)}
+.req .err{color:#B3261E;font-weight:600}
+#calldone p{margin:10px 0 20px}
+@media (max-width:600px){.req{padding:24px 20px}.req form{grid-template-columns:1fr}.req .btn{width:100%}.expect ol{display:block!important}.expect ol li{margin-bottom:18px}}
 </style>
 </head>
 <body data-cur="eur">
 
 <div class="wrap bar">
   <span class="logo">Louie Dela Cruz</span>
-  <a class="btn primary sm" data-track="Schedule" href="#book"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book a call</a>
+  <a class="btn primary sm" data-track="BookClick" href="#book"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book a call</a>
 </div>
 
 <main>
@@ -229,7 +242,7 @@ body[data-cur="aud"] .eur,body[data-cur="aud"] .gbp{display:none}
     <h1 style="margin-top:14px">More enquiries from <em>ads and Google</em>, without the agency bill.</h1>
     <p class="sub">I run your Facebook ads, build a website that turns visitors into enquiries, get you found on Google, and set up GoHighLevel so every lead gets a reply in seconds. One person, one connected system.</p>
     <div class="ctas">
-      <a class="btn primary" data-track="Schedule" href="#book"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book my call</a>
+      <a class="btn primary" data-track="BookClick" href="#book"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book my call</a>
       <a class="walink" data-track="Contact" href="https://wa.me/639161904865?text=Hi%20Louie%2C%20I%20saw%20your%20ad%20and%20want%20to%20chat%20about%20my%20business." rel="noopener" target="_blank"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Z"/></svg>or message me on WhatsApp</a>
     </div>
     <p class="micro">Discovery call &middot; No obligation &middot; Pick a time that suits you</p>
@@ -285,7 +298,7 @@ body[data-cur="aud"] .eur,body[data-cur="aud"] .gbp{display:none}
   </div>
 </section>
 
-<div style="padding:0 0 72px"><div class="wrap"><div class="midcta"><div><h3>Not sure which parts you need?</h3><p>On a quick call I'll look at what you have now and tell you what I'd fix first.</p></div><a class="btn primary" data-track="Schedule" href="#book"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book a call</a></div></div>
+<div style="padding:0 0 72px"><div class="wrap"><div class="midcta"><div><h3>Not sure which parts you need?</h3><p>On a quick call I'll look at what you have now and tell you what I'd fix first.</p></div><a class="btn primary" data-track="BookClick" href="#book"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book a call</a></div></div>
 </div>
 <section style="padding-top:0">
   <div class="wrap">
@@ -323,7 +336,7 @@ body[data-cur="aud"] .eur,body[data-cur="aud"] .gbp{display:none}
       <div class="win"><b>Website, SEO &amp; GBP</b><span>Room Outside: new website, SEO and Google Business Profile, plus quote automation.</span></div>
     </div>
   </div>
-<div class="wrap" style="margin-top:48px"><div class="midcta"><div><h3>Want results like these?</h3><p>Book a call and we'll work out the fastest way to more enquiries for your business.</p></div><a class="btn primary" data-track="Schedule" href="#book"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book a call</a></div>
+<div class="wrap" style="margin-top:48px"><div class="midcta"><div><h3>Want results like these?</h3><p>Book a call and we'll work out the fastest way to more enquiries for your business.</p></div><a class="btn primary" data-track="BookClick" href="#book"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book a call</a></div>
 </div>
 </section>
 
@@ -365,7 +378,7 @@ body[data-cur="aud"] .eur,body[data-cur="aud"] .gbp{display:none}
         <li>AI voice receptionist and AI chat agent</li>
         <li>Monthly report and check-in call</li>
       </ul>
-      <a class="btn primary" data-track="Schedule" href="#book" style="background:var(--peach);color:var(--ink)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book a call to get started</a>
+      <a class="btn primary" data-track="BookClick" href="#book" style="background:var(--peach);color:var(--ink)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book a call to get started</a>
       <p class="fine">3 months minimum, then month to month. Excludes <span class="eur">VAT</span><span class="gbp">VAT</span><span class="aud">GST</span>, ad spend and your GoHighLevel subscription.</p>
     </div>
   </div>
@@ -389,8 +402,20 @@ body[data-cur="aud"] .eur,body[data-cur="aud"] .gbp{display:none}
 <section id="book" class="final proof">
   <div class="wrap">
     <p class="eyebrow">Discovery call</p>
-    <h2 class="h2">Pick a time that suits you</h2>
+    <h2 class="h2">Ask for a call on WhatsApp</h2>
     <p class="sub">No pitch deck, no pressure. Just a straight answer on what would get you more enquiries.</p>
+    <div class="req">
+      <form id="callform" novalidate>
+        <label>Your name<input name="name" autocomplete="name" maxlength="60" required></label>
+        <label>Your business or trade<input name="trade" placeholder="e.g. Fencing, Athlone" autocomplete="organization" maxlength="80" required></label>
+        <label>Do you own or run it?<select name="owner" required><option value="">Choose one</option><option>Yes</option><option>No</option></select></label>
+        <label>Best time to talk<select name="time" required><option value="">Choose one</option><option>Weekday morning</option><option>Weekday afternoon</option><option>Weekday evening</option></select></label>
+        <p class="err" role="alert" hidden>Please fill in all four so I know who's calling.</p>
+        <button class="btn wa" type="submit">Continue on WhatsApp</button>
+        <p class="note">Opens WhatsApp with your details filled in. Press send and I'll confirm a time with you.</p>
+      </form>
+      <div id="calldone" tabindex="-1" hidden><h3>Last step: press send in WhatsApp</h3><p>Your message is ready. If WhatsApp didn't open, use this button.</p><a class="btn wa" href="#book" rel="noopener">Open WhatsApp</a></div>
+    </div>
     <div class="bookgrid">
       <div class="expect">
         <h3>On the call, we'll:</h3>
@@ -399,7 +424,7 @@ body[data-cur="aud"] .eur,body[data-cur="aud"] .gbp{display:none}
           <li><b>Find the quick wins</b>Where leads are slipping through and what I'd fix first.</li>
           <li><b>Give you a clear price</b>Which bundle fits, what it costs and how long it takes. You decide after.</li>
         </ol>
-        <p class="alt2">Can't find a time? <a class="walink" data-track="Contact" href="https://wa.me/639161904865?text=Hi%20Louie%2C%20I%20saw%20your%20ad%20and%20want%20to%20chat%20about%20my%20business." rel="noopener" target="_blank"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Z"/></svg>Message me on WhatsApp</a><br>or <a data-track="Schedule" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1RC0ikQZKr9hyUQJu92bftR6UawkxcwzE_gjjO2T7d1iMP9zHXPqha-qYpUqpKcQGArFcosiYq" rel="noopener" target="_blank">open the booking page in a new tab</a>.</p>
+        <p class="alt2">Prefer to pick a time yourself? Use the calendar below or <a data-track="BookClick" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1RC0ikQZKr9hyUQJu92bftR6UawkxcwzE_gjjO2T7d1iMP9zHXPqha-qYpUqpKcQGArFcosiYq" rel="noopener" target="_blank">open the booking page in a new tab</a>.</p>
       </div>
       <div class="cal">
         <iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1RC0ikQZKr9hyUQJu92bftR6UawkxcwzE_gjjO2T7d1iMP9zHXPqha-qYpUqpKcQGArFcosiYq?gv=true" width="100%" height="760" frameborder="0" scrolling="no" style="border:0" title="Book a discovery call with Louie" loading="lazy"></iframe>
@@ -438,7 +463,7 @@ body[data-cur="aud"] .eur,body[data-cur="aud"] .gbp{display:none}
 </footer>
 
 <div class="sticky" aria-hidden="true">
-  <a class="btn primary" data-track="Schedule" tabindex="-1" href="#book"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book a call</a>
+  <a class="btn primary" data-track="BookClick" tabindex="-1" href="#book"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book a call</a>
   <a class="btn wa wa-ic" data-track="Contact" tabindex="-1" href="https://wa.me/639161904865?text=Hi%20Louie%2C%20I%20saw%20your%20ad%20and%20want%20to%20chat%20about%20my%20business." rel="noopener" target="_blank" aria-label="WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Z"/></svg></a>
 </div>
 
@@ -451,8 +476,23 @@ body[data-cur="aud"] .eur,body[data-cur="aud"] .gbp{display:none}
     c=/^Europe\/(London|Belfast|Guernsey|Jersey|Isle_of_Man)$/.test(tz)?'gbp':/^Australia\//.test(tz)?'aud':'eur';
   }
   document.body.setAttribute('data-cur',c);
-  // Pixel events on contact clicks
-  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-track]');if(a&&window.fbq)fbq('track',a.getAttribute('data-track'))});
+  // Pixel events. A tap on a "Book a call" button is only a tap (custom event BookClick).
+  // Schedule fires once, when a business owner completes the call request form below.
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-track]');if(!a||!window.fbq)return;var n=a.getAttribute('data-track');fbq(n==='BookClick'?'trackCustom':'track',n)});
+  var rf=document.getElementById('callform');
+  rf.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=function(n){return rf.elements[n].value.trim()};
+    var bad=['name','trade','owner','time'].filter(function(n){return !v(n)});
+    ['name','trade','owner','time'].forEach(function(n){rf.elements[n].setAttribute('aria-invalid',bad.indexOf(n)>-1)});
+    if(bad.length){rf.querySelector('.err').hidden=false;rf.elements[bad[0]].focus();return}
+    rf.querySelector('.err').hidden=true;
+    var sent=false;try{sent=sessionStorage.getItem('callreq')==='1'}catch(x){}
+    if(v('owner')==='Yes'&&!sent&&window.fbq){fbq('track','Schedule');try{sessionStorage.setItem('callreq','1')}catch(x){}}
+    var u='https://wa.me/639161904865?text='+encodeURIComponent("Hi Louie, I'd like a call.\nName: "+v('name')+'\nBusiness: '+v('trade')+'\nI own or run it: '+v('owner')+'\nBest time: '+v('time'));
+    var d=document.getElementById('calldone');d.querySelector('a').href=u;rf.hidden=true;d.hidden=false;d.focus();
+    setTimeout(function(){location.href=u},600);
+  });
   // Sticky buttons on mobile after the hero
   var s=document.querySelector('.sticky'),b=document.getElementById('book');
   function f(){var y=window.scrollY,show=y>600&&b.getBoundingClientRect().top>window.innerHeight;s.classList.toggle('show',show)}
