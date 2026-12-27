@@ -471,6 +471,38 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <!-- End Meta Pixel -->
 <link rel="preload" href="/assets/fonts/archivo-var.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=7">
+<style>
+/* home page quiz */
+.quiz-side{min-height:560px;display:flex;align-items:flex-start}
+.quiz{width:100%;padding:26px 26px 22px;background:var(--card);border:1px solid var(--ink);border-radius:var(--r);box-shadow:8px 8px 0 var(--ink)}
+.q-top{display:flex;align-items:center;justify-content:space-between;min-height:44px}
+.q-step{margin:0;font-size:15px;color:var(--muted)}
+.q-back{min-height:44px;min-width:44px;padding:0 4px;border:0;background:none;color:var(--ink);font:600 15px/1 var(--body);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.quiz h2{margin:6px 0 16px;font-size:34px;font-stretch:75%;outline:0}
+.q-opt{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:56px;padding:12px 2px;border:0;border-top:1px solid var(--rule);background:none;color:var(--ink);font:600 17px/1.35 var(--body);text-align:left;text-decoration:none;cursor:pointer}
+.q-opt::after{content:"\2192";flex:none;color:var(--hi-ink);transition:transform .15s}
+.q-opt:hover{color:var(--hi-ink)}
+.q-opt:hover::after{transform:translateX(4px)}
+.q-opt b{display:block;font-weight:700}
+.q-opt i{display:block;margin-top:2px;font-style:normal;font-weight:400;font-size:15px;color:var(--muted)}
+.q-opt[data-k="biz"],.q-opt[data-k="va"]{min-height:92px;font-size:20px}
+.q-ans p{margin:0 0 20px;font-size:17px;line-height:1.55}
+.q-ans .btn{width:100%}
+.q-ans .q-opt{margin-top:14px}
+.q-ans .q-opt+.q-opt{margin-top:0}
+.q-again{display:block;margin-top:6px}
+@media (max-width:900px){
+  .hero{gap:0}
+  .hero-copy{display:contents}
+  .hero-copy>*{order:1}
+  .hero-copy>.go,.hero-copy>.proof{order:3}
+  .hero-side.quiz-side{order:2;min-height:0;margin-top:30px}
+  .quiz{padding:18px 18px 16px;box-shadow:5px 5px 0 var(--ink)}
+  .quiz h2{font-size:29px}
+  .q-opt[data-k="biz"],.q-opt[data-k="va"]{min-height:80px;font-size:18px}
+}
+@media (prefers-reduced-motion:reduce){.q-opt::after{transition:none}}
+</style>
 </head>
 <body data-cur="eur">
 <a class="skip" href="#main">Skip to content</a>
@@ -526,20 +558,15 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     </div>
     <p class="proof"><strong>HighLevel Certified Admin, <a href="https://www.upwork.com/freelancers/~014944e2586fd3eac4" rel="noopener" target="_blank">Top Rated on Upwork</a>.</strong> 1,100+ hours and 4 years in GoHighLevel, including onboarding and support for Extendly, Krista Mashore Coaching and Tradie Web Guys.</p>
   </div>
-  <div class="hero-side">
-    <figure class="portrait">
-      <img src="/images/louie-portrait.webp" alt="Louie Dela Cruz, Facebook ads and GoHighLevel specialist, arms crossed" width="517" height="720" fetchpriority="high">
-    </figure>
-    <div class="docket">
-      <p class="d-label">Client result &middot; Nov 2026</p>
-      <p class="d-title">Fencing contractor, Ireland. Facebook lead form ads.</p>
-      <dl>
-        <dt>Leads</dt><dd>13</dd>
-        <dt>Ad spend</dt><dd>&euro;71.21</dd>
-        <dt>Cost per lead</dt><dd class="big">&euro;5.48</dd>
-      </dl>
-      <a href="/case-studies/ireland-facebook-lead-form-vs-landing-page/">See how &rarr;</a>
-    </div>
+  <div class="hero-side quiz-side">
+    <section class="quiz" id="quiz" aria-labelledby="quiz-q">
+      <div class="q-top"><p class="q-step" id="quiz-step">Find what you need in 3 taps</p><button type="button" class="q-back" id="quiz-back" hidden>Back</button></div>
+      <h2 id="quiz-q" tabindex="-1">What brings you here?</h2>
+      <div id="quiz-body" class="q-opts">
+        <a class="q-opt" data-k="biz" href="/services/"><span><b>I run a business</b><i>I want more customers, or less admin</i></span></a>
+        <a class="q-opt" data-k="va" href="/va/"><span><b>I'm a VA, or want to be one</b><i>Libreng guides, tools at training</i></span></a>
+      </div>
+    </section>
   </div>
 </div>
 
@@ -1017,6 +1044,84 @@ document.querySelectorAll('.vid source').forEach(function (s) {
   box.addEventListener('mouseleave', function () { stage.style.transform = ''; });
 })();
 </script>
+
+<script>
+/* Home page quiz: sends business owners and VAs to the right page. Without JavaScript the first two options are plain links. */
+(function () {
+  var q = document.getElementById('quiz'); if (!q) return;
+  var body = document.getElementById('quiz-body'), head = document.getElementById('quiz-q'), step = document.getElementById('quiz-step'), back = document.getElementById('quiz-back');
+  var first = body.innerHTML, path = [];
+  var ie = function (irish, other) { return function (r) { return r === 'ie' ? irish : other; }; };
+  var where = {q: 'Where is your business?', o: [['ie', 'Ireland'], ['uk', 'United Kingdom'], ['au', 'Australia'], ['nz', 'New Zealand'], ['xx', 'Somewhere else']]};
+  var T = {
+    biz: {q: "What's the biggest problem right now?", o: [['ads', 'Not enough enquiries'], ['calls', 'I miss calls or reply too late'], ['quotes', 'I send quotes, then hear nothing'], ['web', "My website doesn't bring in work"], ['hire', 'I need a VA or GoHighLevel help'], ['price', 'I just want to see prices']]},
+    'biz.ads': where, 'biz.calls': where, 'biz.quotes': where, 'biz.web': where, 'biz.hire': where, 'biz.price': where,
+    va: {q: 'Nasaan ka na ngayon?', o: [['zero', 'Magsisimula pa lang, walang experience'], ['apply', 'Nag-a-apply, wala pang client'], ['client', 'May client na ako'], ['skill', 'Gusto kong matuto ng bagong skill']]},
+    'va.zero': {q: 'May laptop ka na ba?', o: [['yes', 'Meron na'], ['no', 'Wala pa, o hindi ko alam kung pasado']]},
+    'va.apply': {q: 'Saan ka nahihirapan?', o: [['reply', 'Walang nagre-reply'], ['interview', 'Kinakabahan ako sa interview'], ['rate', 'Hindi ko alam kung magkano ang sisingilin'], ['scam', 'Baka scam ang job offer']]},
+    'va.client': {q: 'Ano ang kailangan mo?', o: [['raise', 'Taasan ang rate ko'], ['late', 'Late magbayad ang client'], ['scope', 'Dagdag nang dagdag ang tasks'], ['paid', 'PayPal, Wise o Payoneer?'], ['lost', 'Nawalan ako ng client']]},
+    'va.skill': {q: 'Alin ang gusto mong matutunan?', o: [['ghl', 'GoHighLevel'], ['medical', 'Medical VA'], ['social', 'Social media'], ['ai', 'AI para sa VA work'], ['any', 'Hindi ko pa alam']]}
+  };
+  /* answer: heading, text, [main link, label], [second link, label], what to say on WhatsApp */
+  var A = {
+    'biz.ads': ['Start with Facebook lead form ads', 'People leave their details inside Facebook, so there is less to click through. An Irish fencing contractor got 13 leads at \u20ac5.48 each this way. Your numbers will depend on your trade, area and offer.', [ie('/facebook-ads-ireland/', '/services/facebook-ads-management/'), 'See how the ads work'], ['/calculators/facebook-ads-calculator/', 'Work out what your budget could bring'], 'I need more enquiries'],
+    'biz.calls': ['Get every call answered', "An AI receptionist picks up when you're on a job, takes the details and texts you. Missed calls can also get an automatic text back.", [ie('/ai-receptionist-ireland/', '/services/ai-voice-chat-agents/'), 'See the AI receptionist'], ['/tools/missed-call-cost-calculator/', 'Work out what missed calls cost you'], "I'm missing calls or replying too late"],
+    'biz.quotes': ['Put your quote follow-up on autopilot', 'A CRM can text and email each person after you quote, and stop when they answer. You see every open quote in one place.', [ie('/crm-for-small-business-ireland/', '/services/gohighlevel-crm-setup/'), 'See the CRM setup'], ['/calculators/quote-follow-up-calculator/', 'Work out what follow-up is worth'], 'My quotes go quiet and I need follow-up'],
+    'biz.web': ['Get a website built to bring enquiries', 'You need clear prices or a clear next step, a page for each service, and forms that reach you straight away. Google ranking then builds over a few months.', [ie('/website-design-ireland/', '/services/website-design/'), 'See websites and prices'], ['/services/seo/', 'See how I help you rank on Google'], "My website isn't bringing in work"],
+    'biz.hire': ['Work with a certified GoHighLevel VA', "I'm a HighLevel Certified Admin with 4 years in GoHighLevel. I can build, fix or look after your account, in your business hours.", ['/services/gohighlevel-va-support/', 'See VA support'], ['/blog/virtual-assistant-rates-philippines/', 'See what VAs in the Philippines charge'], 'I need a VA or GoHighLevel help'],
+    'biz.price': ['Here are the prices', 'There are three fixed-price options, from a one-off website and CRM setup to ads, website and SEO together.', ['#pricing', 'See all prices'], ['/calculators/agency-vs-freelancer-cost-calculator/', 'Compare with an agency'], 'I have a question about your prices'],
+    'va.zero.yes': ['Simulan sa 7 steps', 'Hindi kailangan ng experience para magsimula. Aralin muna ang basic Google tools, pumili ng isang klase ng VA work, gumawa ng sample, saka mag-apply.', ['/blog/how-to-become-virtual-assistant-no-experience/', 'Basahin ang 7 steps'], ['/skills/', 'Libreng courses para sa beginners']],
+    'va.zero.no': ['I-check muna ang laptop mo', 'Karaniwang hanap ng clients: 8GB RAM, Core i5 o Ryzen 5, SSD, at 10 hanggang 25 Mbps na internet na may backup. I-check muna bago ka bumili.', ['/tools/va-laptop-checker/', 'I-check kung pasado'], ['/blog/virtual-assistant-laptop-requirements/', 'Basahin ang laptop guide']],
+    'va.apply.reply': ['Ayusin ang proposal mo', 'Unahin ang problema ng client, hindi ang sarili mong kwento. Magbigay ng isang sample na kapareho ng trabahong hinahanap nila.', ['/tools/va-proposal-builder/', 'Gumawa ng proposal'], ['/blog/onlinejobs-ph-guide/', 'Basahin ang OnlineJobs.ph guide']],
+    'va.apply.interview': ['Maghanda ng isang malinaw na sagot', 'Halos laging unang tanong ang "Tell me about yourself." Gawin muna ang sagot mo, saka mag-practice nang malakas.', ['/tools/tell-me-about-yourself-answer/', 'Gawin ang sagot ko'], ['/blog/virtual-assistant-interview-questions/', 'Tingnan ang ibang interview questions']],
+    'va.apply.rate': ['Alamin ang minimum rate mo', 'Karaniwang $3 hanggang $5 kada oras ang beginner. Kuwentahin mo muna ang gastos, fees at oras mo para hindi ka malugi.', ['/tools/va-rate-calculator/', 'Kuwentahin ang rate ko'], ['/blog/virtual-assistant-rates-philippines/', 'Tingnan ang rates kada role']],
+    'va.apply.scam': ['Huwag munang magbayad o magbigay ng ID', 'Hindi ka dapat pinagbabayad para makapagtrabaho. I-check muna ang offer bago ka sumagot.', ['/tools/va-job-scam-checker/', 'I-check ang job offer'], ['/blog/va-job-scams-philippines/', 'Basahin ang 8 red flags']],
+    'va.client.raise': ['Humingi ng raise nang may patunay', 'Ilista ang mga nagawa mo at ang naging resulta, saka sabihin ang bagong rate at kung kailan magsisimula.', ['/tools/va-raise-request-message/', 'Gawin ang message ko'], ['/blog/virtual-assistant-rates-philippines/', 'Tingnan ang rates ngayon']],
+    'va.client.late': ['Magpadala ng magalang na reminder', 'Ilagay ang invoice number, halaga at petsa. Maikli lang at hindi kailangang mag-sorry.', ['/tools/va-payment-reminder-message/', 'Gawin ang reminder ko'], ['/blog/paypal-vs-wise-vs-payoneer-philippines/', 'Paano tumanggap ng bayad']],
+    'va.client.scope': ['Magalang na lagyan ng presyo ang dagdag', 'Puwede kang pumayag, pero sabihin na wala ito sa napagkasunduan at magbigay ng presyo o ibang petsa.', ['/tools/va-scope-creep-reply/', 'Gawin ang sagot ko'], ['/blog/how-to-keep-va-clients-long-term/', 'Paano tumagal ang client']],
+    'va.client.paid': ['Ikumpara ang matatanggap mong piso', 'Magkakaiba ang fees at palitan. Ilagay ang rate na nakikita mo ngayon sa bawat app para makita kung alin ang mas malaki.', ['/tools/va-payout-calculator/', 'Ikumpara ngayon'], ['/blog/paypal-vs-wise-vs-payoneer-philippines/', 'Basahin ang buong guide']],
+    'va.client.lost': ['Hindi pa tapos ang laban', 'Kunin muna ang huling bayad at feedback, i-update ang resume, saka mag-apply ulit nang tuloy-tuloy.', ['/blog/lost-va-client-christmas/', 'Ano ang gagawin ngayon'], ['/tools/va-proposal-builder/', 'Gumawa ng bagong proposal']],
+    'va.skill.ghl': ['Magsimula sa GoHighLevel basics', 'CRM ito na gamit ng maraming agency. Aralin ang contacts, calendar at simpleng workflow, saka gumawa ng sample build.', ['/blog/gohighlevel-tutorial-tagalog/', 'Tagalog tutorial'], ['/blog/how-to-become-gohighlevel-va-philippines/', 'Paano maging GoHighLevel VA']],
+    'va.skill.medical': ['Alamin muna ang trabaho ng Medical VA', 'Karaniwan itong appointments, insurance at patient calls, at kailangan ng maingat na paghawak ng private information.', ['/blog/medical-virtual-assistant-philippines/', 'Basahin ang Medical VA guide'], ['/blog/medical-va-interview-questions/', 'Medical VA interview questions']],
+    'va.skill.social': ['Gumawa ng maliit na portfolio', 'Pumili ng isang negosyo at gumawa ng ilang sample posts para may maipakita ka sa client.', ['/blog/social-media-virtual-assistant-philippines/', 'Basahin ang social media VA guide'], ['/resources/', 'Kunin ang libreng templates']],
+    'va.skill.ai': ['Gamitin ang AI bilang katulong', 'Unahin ang emails, summaries at SOPs. Lagi pa ring i-check ang sagot, at huwag maglagay ng private client data.', ['/blog/ai-skills-virtual-assistant-2027/', 'Basahin ang AI skills guide'], ['/resources/', 'Kunin ang libreng AI prompts']],
+    'va.skill.any': ['Subukan muna ang basics', 'Pumili ng isang libreng course at tapusin. Mas madaling pumili ng specialty kapag nasubukan mo na ang trabaho.', ['/skills/', 'Tingnan ang libreng courses'], ['/va/', 'Basahin ang mga VA guide']]
+  };
+  var PLACE = {ie: 'Ireland', uk: 'the UK', au: 'Australia', nz: 'New Zealand'}, CUR = {ie: 'eur', uk: 'gbp', au: 'aud', nz: 'aud'};
+  function esc(t) { return t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
+  function log(n, d) { if (window.fbq) window.fbq('trackCustom', n, d); }
+  function draw(move) {
+    var va = path[0] === 'va', n = path.length;
+    if (va) q.setAttribute('lang', 'fil'); else q.removeAttribute('lang');
+    back.hidden = !n; back.textContent = va ? 'Bumalik' : 'Back';
+    if (!n) { step.textContent = 'Find what you need in 3 taps'; head.textContent = 'What brings you here?'; body.className = 'q-opts'; body.innerHTML = first; }
+    else if (n < 3) {
+      var t = T[path.join('.')];
+      step.textContent = (va ? 'Tanong ' : 'Question ') + (n + 1) + (va ? ' sa 3' : ' of 3'); head.textContent = t.q; body.className = 'q-opts';
+      body.innerHTML = t.o.map(function (o) { return '<button type="button" class="q-opt" data-k="' + o[0] + '"><span>' + esc(o[1]) + '</span></button>'; }).join('');
+    } else {
+      var r = path[2], a = A[va ? path.join('.') : path[0] + '.' + path[1]], u = a[2][0]; if (typeof u === 'function') u = u(r);
+      step.textContent = va ? 'Ito ang para sa\u2019yo' : 'Your answer'; head.textContent = a[0]; body.className = 'q-ans';
+      var h = '<p>' + esc(a[1]) + '</p><a class="btn" href="' + u + '">' + esc(a[2][1]) + '</a><a class="q-opt" href="' + a[3][0] + '"><span>' + esc(a[3][1]) + '</span></a>';
+      if (va) h += '<a class="q-opt" href="https://www.youtube.com/@ghlvalouie" rel="noopener" target="_blank"><span>Manood ng libreng lessons sa YouTube</span></a>';
+      else h += '<a class="q-opt" href="https://wa.me/639161904865?text=' + encodeURIComponent('Hi Louie, I did the quiz on your website. ' + a[4] + '.' + (PLACE[r] ? " I'm in " + PLACE[r] + '.' : '')) + '" rel="noopener" target="_blank"><span>Ask me about it on WhatsApp</span></a>';
+      body.innerHTML = h + '<button type="button" class="q-back q-again" data-again>' + (va ? 'Magsimula ulit' : 'Start again') + '</button>';
+      if (CUR[r] && !va) { var c = document.querySelector('[data-set-cur="' + CUR[r] + '"]'); if (c) c.click(); }
+      log('QuizResult', {answer: path.join('.')});
+    }
+    if (move) head.focus({preventScroll: true});
+  }
+  body.addEventListener('click', function (e) {
+    if (e.target.closest('[data-again]')) { path = []; draw(true); return; }
+    var o = e.target.closest('[data-k]'); if (!o || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault(); if (!path.length) log('QuizStart', {who: o.getAttribute('data-k')});
+    path.push(o.getAttribute('data-k')); draw(true);
+    var y = q.getBoundingClientRect().top; if (y < 70) window.scrollBy(0, y - 80);
+  });
+  back.addEventListener('click', function () { path.pop(); draw(true); });
+})();
+</script>
+
 <!-- wa-float -->
 <a class="wa-float" href="https://wa.me/639161904865?text=Hi%20Louie%2C%20I%20saw%20your%20website%20and%20want%20to%20chat%20about%20my%20business." rel="noopener" target="_blank" aria-label="Message Louie on WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.07c-.24.68-1.42 1.3-1.96 1.35-.5.05-1.13.07-1.83-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.16-4.94-4.35-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.97 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.62-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/></svg><span>Message me on WhatsApp</span></a>
 <script>(function(){var b=document.querySelector('.wa-float');if(!b)return;function f(){b.classList.toggle('show',window.scrollY>500)}window.addEventListener('scroll',f,{passive:true});f();})();</script>
