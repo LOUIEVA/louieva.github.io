@@ -503,6 +503,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   .q-opt[data-k="biz"],.q-opt[data-k="va"]{min-height:80px;font-size:18px}
 }
 /* what shows for each quiz answer */
+body:not([data-view="start"]) .hero .s-only,body[data-view="start"] .hero .s-not{display:none}
 .strip b i{font-style:normal}
 .fit{display:none}
 body:is([data-view="biz"],[data-view="biz-price"]) .va-home{display:none}
@@ -576,11 +577,12 @@ body[data-view="biz-price"] .fit.on,body[data-view="biz"] .fit.on{display:block}
 <div class="wrap hero">
   <div class="hero-copy">
     <p class="kicker">Small businesses &middot; Filipino VAs</p>
-    <h1>More jobs booked. <span class="hl">More VAs hired.</span></h1>
-    <p class="intro">I'm Louie. I run ads, websites, SEO and GoHighLevel for small businesses in Ireland, the UK and Australia. I also make free guides and tools for Filipino VAs. Pick one and I'll show you what fits.</p>
+    <h1>Get more customers. <span class="hl">Or get hired as a VA.</span></h1>
+    <p class="intro">I'm Louie. I got laid off from a BPO, taught myself GoHighLevel, and now build ads, websites and follow-up systems for businesses in Ireland, the UK and Australia. I can do that work for you, or help you become a VA with free guides and tools.</p>
     <div class="go">
-      <a class="btn wa" href="https://wa.me/639161904865?text=Hi%20Louie%2C%20I%20saw%20your%20website%20and%20want%20to%20chat%20about%20my%20business." rel="noopener" target="_blank"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.07c-.24.68-1.42 1.3-1.96 1.35-.5.05-1.13.07-1.83-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.16-4.94-4.35-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.97 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.62-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/></svg>Message me on WhatsApp</a>
-      <a class="btn ghost" href="#book"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book a call</a>
+      <a class="btn wa" href="https://wa.me/639161904865?text=Hi%20Louie%2C%20I%20saw%20your%20website%20and%20want%20to%20chat%20about%20my%20business." rel="noopener" target="_blank"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.07c-.24.68-1.42 1.3-1.96 1.35-.5.05-1.13.07-1.83-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.16-4.94-4.35-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.97 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.62-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/></svg><span class="s-not">Message me on WhatsApp</span><span class="s-only">Get help with my business</span></a>
+      <a class="btn ghost s-only" href="#va-start">Get free VA tools</a>
+      <a class="btn ghost s-not" href="#book"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book a call</a>
       <a class="more has-price" href="#pricing">See the prices &rarr;</a>
     </div>
     <p class="proof"><strong>HighLevel Certified Admin, <a href="https://www.upwork.com/freelancers/~014944e2586fd3eac4" rel="noopener" target="_blank">Top Rated on Upwork</a>.</strong> 1,100+ hours and 4 years in GoHighLevel, including onboarding and support for Extendly, Krista Mashore Coaching and Tradie Web Guys.</p>
